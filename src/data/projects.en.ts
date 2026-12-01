@@ -137,19 +137,146 @@ const translations: Record<string, Translation> = {
       'Supabase',
     ],
   },
-  itera: {
-    eyebrow: 'MMORPG companion',
-    summary: 'MMORPG companion web app with auditable rules. Completed MVP.',
-    problem: 'Present auditable rules in an MMORPG companion web app.',
-    role: 'Implementation of the interface and rules.',
-    scope: ['MMORPG companion web app', 'Auditable rules'],
-    constraints: ['Completed MVP'],
-    architecture: 'React 19, TypeScript, Vite and Sass.',
-    decisions: 'Keep the companion rules auditable.',
-    validation: 'Completed MVP.',
-    currentState: 'Completed MVP.',
-    limitations: [],
-    stack: ['React 19', 'TypeScript', 'Vite', 'Sass'],
+  'open-megazord': {
+    eyebrow: 'Developer tooling · open source',
+    summary:
+      'Modular OpenCode setup that organizes plugins, MCPs, skills and agents into compatible profiles, with conflicts documented.',
+    problem:
+      'Combine extensions from a growing ecosystem without installing redundant or incompatible tools.',
+    role:
+      'Ecosystem curation, manifest modeling and implementation of profiles and the installer.',
+    scope: [
+      'Catalog of plugins, MCPs, skills and agents',
+      'Core, vibe, builder and mega profiles',
+      'Explicit compatibility rules',
+      'Installer with dry-run and safe mode',
+      'Automated manifest validation',
+    ],
+    constraints: [
+      'Open-source project in development',
+      'Full automatic merge remains on the roadmap',
+    ],
+    architecture:
+      'JSON manifests as the source of truth, configurable profiles, Shell scripts and continuous validation on GitHub.',
+    decisions:
+      'Separate the complete catalog from install profiles and preserve the existing opencode.json configuration in safe mode.',
+    validation:
+      'The repository documents dry-run, manifest validation and compatibility rules.',
+    currentState:
+      'Active project with install profiles and a safe installer available in the repository.',
+    limitations: ['Full automatic merging is planned, not implemented.'],
+    stack: ['Shell', 'JSON', 'GitHub Actions', 'OpenCode'],
+    coverAlt:
+      'Illustration of developer tooling modules organized into compatible profiles.',
+    coverCaption: 'Modular profiles and explicit compatibility for OpenCode.',
+  },
+  'guaiamu-travel-platform': {
+    eyebrow: 'Digital product · nautical tourism',
+    summary:
+      'Mobile-first guide to discover beaches, boat tours, local guides and crossings in Angra dos Reis and Ilha Grande.',
+    problem:
+      'Help visitors discover nautical experiences and turn local references into explorable itineraries.',
+    role:
+      'Concept and implementation of a frontend-first MVP, from navigation to discovery and map experiences.',
+    scope: [
+      'Search and filters for nautical experiences',
+      'Interactive illustrated map and editable itinerary',
+      'Editorial content, guide and business profiles',
+      'Demonstration community feed, crossings and packages',
+    ],
+    constraints: [
+      'Demonstrable MVP with curated data and browser-based interactions',
+      'No authentication, payments or real message delivery',
+      'Supabase and map services are optional integrations',
+    ],
+    architecture:
+      'Next.js 14, React 18, TypeScript and Tailwind, with curated data and optional integrations with Supabase/PostGIS and map providers.',
+    decisions:
+      'Keep the demo navigable without credentials and clarify the limits between local flows and real integrations.',
+    validation:
+      'The repository documents routes, MVP scope and includes a smoke test for public pages.',
+    currentState:
+      'Demonstrable MVP; user persistence and actions are local, with no required backend.',
+    limitations: [
+      'User interactions persist only in the browser.',
+      'There are no payments, authentication or real message delivery.',
+    ],
+    stack: ['Next.js 14', 'React 18', 'TypeScript', 'Tailwind CSS', 'Supabase/PostGIS'],
+    coverAlt:
+      'Illustration of a nautical route between islands on a stylized map of Angra dos Reis.',
+    coverCaption:
+      'Nautical discovery and local experiences in Angra dos Reis and Ilha Grande.',
+  },
+  'new-horizon': {
+    eyebrow: 'Digital product · public procurement',
+    summary:
+      'Digital experience to make public tenders easier to understand and organize the work of participating businesses.',
+    problem:
+      'Lower the barrier created by lengthy notices and procurement processes that are difficult to track.',
+    role:
+      'Product concept and implementation of an MVP with a workflow and local tools for reviewing tender notices.',
+    scope: [
+      'Opportunity tracking workflow',
+      'Reading and reviewing data extracted from PDFs',
+      'Local generation of checklists, folders and spreadsheets',
+      'Browser-based file export',
+    ],
+    constraints: [
+      'MVP application with simulated API route data',
+      'No active PNCP integration or database persistence in this phase',
+      'Local export; selected PDFs are not uploaded to the server',
+    ],
+    architecture:
+      'Next.js App Router, TypeScript, SCSS Modules, Zod and state components; parsing and export run in the browser.',
+    decisions:
+      'Separate demonstrable features from the roadmap and process documents locally without transferring the notice to a server.',
+    validation:
+      'The repository includes type checking and Vitest tests for the MVP.',
+    currentState:
+      'MVP in demonstrable phase; public-source integration and a real backend remain future steps.',
+    limitations: [
+      'The product is not a substitute for legal or financial advice.',
+      'This version does not retrieve opportunities from an active data source.',
+    ],
+    stack: ['Next.js', 'TypeScript', 'Zod', 'Vitest', 'PDF.js', 'ExcelJS'],
+    coverAlt:
+      'Illustration of procurement documents organized into a digital workflow.',
+    coverCaption: 'From tender notice to an organized participation process.',
+  },
+  'vending-machine': {
+    eyebrow: 'SaaS product · sales operations',
+    summary:
+      'Multi-tenant sales cockpit for configuring company context and tracking leads, conversations and meetings.',
+    problem:
+      'Bring sales configuration, opportunity tracking and agent operations into a product experience.',
+    role:
+      'Product concept and development of the cockpit areas, with an architecture prepared for tenant isolation.',
+    scope: [
+      'Public product and email-authentication areas',
+      'Customer cockpit and admin panel',
+      'Supabase database with tenant-level RLS policies',
+      'Organization of leads, conversations and meetings',
+    ],
+    constraints: [
+      'Lab project; agent and outbound integrations do not yet have a finalized contract',
+      'Global admin panel is restricted to authorized users by design',
+    ],
+    architecture:
+      'Next.js 14, TypeScript and Supabase Auth/PostgreSQL, with RLS for tenant data isolation.',
+    decisions:
+      'Keep the service-role key on the server and separate customer access from the admin panel.',
+    validation:
+      'The repository records current status, open decisions and database setup steps.',
+    currentState:
+      'MVP in the lab; authentication, outbound consent and the agent engine still need finalized contracts.',
+    limitations: [
+      'The autonomous agent is not active.',
+      'The Supabase project must be configured to enable authenticated areas.',
+    ],
+    stack: ['Next.js 14', 'TypeScript', 'Supabase Auth', 'PostgreSQL', 'RLS'],
+    coverAlt:
+      'Illustration of a sales cockpit with lead cards, conversations and meetings.',
+    coverCaption: 'A central workspace for tracking sales operations.',
   },
   lia: {
     eyebrow: 'Local services',

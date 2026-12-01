@@ -7,21 +7,22 @@ export const metadata = pageMetadata(
   'pt',
   '/projetos',
   'Projetos | Luis Fellype Botelho',
-  'Plataforma publicada, MVPs concluídos, estudos e legados de Luis Fellype Botelho, com status explícito em cada projeto.',
+  'Produtos publicados, ferramentas open source e MVPs demonstráveis de Luis Fellype Botelho, com escopo e estado atual de cada projeto.',
 )
 
 export default function ProjectsPage() {
   return (
     <main id="conteudo" className={styles.main}>
-      <p className="eyebrow">Projetos / catálogo</p>
-      <h1>O que existe no mapa.</h1>
+      <p className="eyebrow">Projetos / portfólio selecionado</p>
+      <h1>Produtos, ferramentas e soluções em evolução.</h1>
       <p className={styles.intro}>
-        Plataforma em produção, MVPs concluídos, estudos e legados. O status faz
-        parte da descrição de cada projeto.
+        De uma plataforma publicada a ferramentas open source e MVPs
+        demonstráveis. Cada case deixa claro o que está pronto, o que é
+        experimental e quais decisões ainda fazem parte do roadmap.
       </p>
       <section className={styles.group} aria-labelledby="projetos-solidos">
-        <h2 id="projetos-solidos">Projetos</h2>
-        <p>Trabalhos com MVP concluído ou plataforma publicada.</p>
+        <h2 id="projetos-solidos">Projetos em destaque</h2>
+        <p>Os trabalhos mais representativos da minha atuação técnica e de produto.</p>
         <div className={styles.grid}>
           {featuredProjects.map((project) => (
             <ProjectCard key={project.slug} project={project} />
@@ -29,10 +30,10 @@ export default function ProjectsPage() {
         </div>
       </section>
       <section className={styles.group} aria-labelledby="estudos-legado">
-        <h2 id="estudos-legado">Estudos e legado</h2>
+        <h2 id="estudos-legado">Mais projetos e experimentos</h2>
         <p>
-          Fundação, laboratórios e projetos antigos, apresentados com o escopo
-          que possuem.
+          MVPs técnicos, estudos e projetos anteriores, organizados pelo escopo
+          que realmente têm.
         </p>
         <div className={styles.grid}>
           {studyProjects.map((project) => (

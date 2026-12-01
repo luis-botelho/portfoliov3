@@ -10,21 +10,22 @@ export const metadata = pageMetadata(
   'en',
   '/projetos',
   'Projects | Luis Fellype Botelho',
-  'Published platform, completed MVPs, studies and legacy projects by Luis Fellype Botelho, with an explicit status for each one.',
+  'Published products, open-source tools and demonstrable MVPs by Luis Fellype Botelho, with the scope and current state of each project.',
 )
 
 export default function ProjectsPage() {
   return (
     <main id="conteudo" className={styles.main}>
-      <p className="eyebrow">Projects / catalog</p>
-      <h1>What’s on the map.</h1>
+      <p className="eyebrow">Projects / selected portfolio</p>
+      <h1>Products, tools and evolving solutions.</h1>
       <p className={styles.intro}>
-        Platform in production, completed MVPs, studies and legacy projects. The
-        status is part of each project description.
+        From a published platform to open-source tools and demonstrable MVPs.
+        Each case makes clear what is ready, what is experimental and what
+        remains on the roadmap.
       </p>
       <section className={styles.group} aria-labelledby="projetos-solidos">
-        <h2 id="projetos-solidos">Projects</h2>
-        <p>Work with a completed MVP or a published platform.</p>
+        <h2 id="projetos-solidos">Featured projects</h2>
+        <p>My most representative product and engineering work.</p>
         <div className={styles.grid}>
           {englishFeaturedProjects.map((project) => (
             <ProjectCard locale="en" key={project.slug} project={project} />
@@ -32,8 +33,8 @@ export default function ProjectsPage() {
         </div>
       </section>
       <section className={styles.group} aria-labelledby="estudos-legado">
-        <h2 id="estudos-legado">Studies and legacy</h2>
-        <p>Foundations, labs and older projects, described with their actual scope.</p>
+        <h2 id="estudos-legado">More projects and experiments</h2>
+        <p>Technical MVPs, studies and earlier projects, presented with their actual scope.</p>
         <div className={styles.grid}>
           {englishStudyProjects.map((project) => (
             <ProjectCard locale="en" key={project.slug} project={project} />

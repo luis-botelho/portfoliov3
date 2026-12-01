@@ -23,7 +23,7 @@ const identity = {
       '@id': `${siteUrl}/#person`,
       name: 'Luis Fellype Botelho',
       url: siteUrl,
-      jobTitle: 'Desenvolvedor Full-stack Júnior',
+      jobTitle: 'Desenvolvedor Full-stack',
       sameAs: [
         'https://github.com/luis-botelho',
         'https://linkedin.com/in/luis-botelho',

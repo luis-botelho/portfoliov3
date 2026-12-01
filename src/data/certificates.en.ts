@@ -136,10 +136,10 @@ export const englishRelations: Record<string, string> = {
     'Documenting architecture (user-flow, data-flow, ERD) before writing code is the opposite of uncontrolled vibe coding — a discipline reinforced by this certificate.',
   'blue-2021-frontend-tasks:mini-kanban-veritas':
     'React task interfaces: state, editing and workflow organization.',
-  'blue-2021-components-usestate:itera':
-    'React components and state support the form and path comparison.',
-  'blue-2021-logica:itera':
-    'Programming logic applied to eligibility rules and deterministic ranking.',
+  'blue-2021-components-usestate:guaiamu-travel-platform':
+    'React components and state support navigation, filters and interactive guide experiences.',
+  'blue-2021-logica:guaiamu-travel-platform':
+    'Programming logic applied to filters, itineraries and discovery flows in the MVP.',
   'blue-2021-backend-final:safeanchor':
     'SQL modeling and Prisma connect to vessel and maintenance persistence.',
   'blue-2021-crud-filmes:safeanchor':

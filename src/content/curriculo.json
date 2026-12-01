@@ -2,12 +2,12 @@
   "identity": {
     "name": "Luis Fellype Botelho",
     "tagline": {
-      "pt": "Desenvolvedor Full-stack Júnior | React, TypeScript, Next.js, Node.js, Go, PostgreSQL",
-      "en": "Junior Full-stack Developer | React, TypeScript, Next.js, Node.js, Go, PostgreSQL"
+      "pt": "Desenvolvedor Full-stack | Produtos web, APIs e plataformas | Engenharia de Software em curso",
+      "en": "Full-stack Developer | Web products, APIs and platforms | Software Engineering student"
     },
     "contacts": {
       "phone": "(24) 99277-2357",
-      "email": "botelho.techie@outlook.com",
+      "email": "luisfellypebotelho@gmail.com",
       "city": { "pt": "Angra dos Reis, RJ", "en": "Angra dos Reis, RJ, Brazil" },
       "linkedin": "linkedin.com/in/luis-botelho",
       "github": "github.com/luis-botelho",
@@ -15,8 +15,8 @@
     }
   },
   "summary": {
-    "pt": "Desenvolvedor full-stack júnior e estudante de Engenharia de Software (Estácio). Publiquei uma plataforma territorial em produção (Caminhos de Mambucaba) com Next.js, React, TypeScript e Supabase/PostgreSQL, e construí APIs e MVPs com Node.js, Fastify, Go e Docker. Passagem como front-end júnior na OSF Digital e em suporte de TI, somada a anos de atendimento, vendas B2B e rotina de licitações. Inglês avançado.",
-    "en": "Junior full-stack developer and Software Engineering student at Estácio. I published a territorial platform in production (Caminhos de Mambucaba) with Next.js, React, TypeScript and Supabase/PostgreSQL, and built APIs and MVPs with Node.js, Fastify, Go and Docker. Experience as a junior front-end developer at OSF Digital and in IT support, alongside years of customer service, B2B sales and public tender work. Advanced English."
+    "pt": "Desenvolvedor full-stack e estudante de Engenharia de Software na Estácio, com atuação na concepção e implementação de produtos web, APIs e plataformas. Publiquei o Caminhos de Mambucaba e desenvolvi projetos com Next.js, React, TypeScript, Node.js, Go e PostgreSQL. Trabalho da modelagem de domínio à interface, dados e publicação. Inglês avançado.",
+    "en": "Full-stack developer and Software Engineering student at Estácio, focused on designing and building web products, APIs and platforms. I published Caminhos de Mambucaba and developed projects with Next.js, React, TypeScript, Node.js, Go and PostgreSQL. My work spans domain modeling, interfaces, data and deployment. Advanced English."
   },
   "experience": [
     {
@@ -50,68 +50,86 @@
           "Updated the product catalog and fixed interface bugs."
         ]
       }
-    },
-    {
-      "company": "Virtua Max Comunicação",
-      "role": { "pt": "Técnico de Apoio ao Usuário de Informática (Help Desk I)", "en": "IT User Support Technician (Help Desk I)" },
-      "period": { "pt": "20/07/2021 a 20/12/2021", "en": "20 Jul 2021 – 20 Dec 2021" },
-      "location": { "pt": "Bom Jardim de Minas, MG", "en": "Bom Jardim de Minas, MG, Brazil" },
-      "bullets": {
-        "pt": [
-          "Prestei suporte de 1º nível com diagnóstico e solução de problemas em sistemas, equipamentos e infraestrutura.",
-          "Registrei chamados e acompanhei a resolução junto aos usuários."
-        ],
-        "en": [
-          "Provided first-level support, diagnosing and resolving issues with systems, equipment and infrastructure.",
-          "Logged tickets and followed up on resolutions with users."
-        ]
-      }
     }
   ],
   "projects": [
     {
       "name": "Caminhos de Mambucaba",
-      "status": { "pt": "Plataforma em produção · MVP publicado", "en": "Platform in production · MVP published" },
+      "status": { "pt": "Plataforma em produção", "en": "Platform in production" },
       "bullets": {
         "pt": [
-          "Publiquei plataforma territorial com concepção, interface, modelagem de conteúdo e implementação full-stack em Next.js 16, React 19, TypeScript, Tailwind, Leaflet e Supabase/PostgreSQL com RLS.",
-          "Entreguei experiências, mapa, cadastro de iniciativas e demandas com protocolo e exportação em texto, JSON e PDF, observatório, SEO técnico e redirecionamentos do WordPress antigo.",
-          "Operação publicada na Vercel, em caminhosdemambucaba.live."
+          "Concebi e publiquei uma plataforma territorial full-stack com Next.js 16, React 19, TypeScript, Leaflet e Supabase/PostgreSQL com RLS.",
+          "Implementei experiências, mapa, cadastro de iniciativas e demandas com protocolo e exportação em texto, JSON e PDF.",
+          "Operação publicada na Vercel em caminhosdemambucaba.live."
         ],
         "en": [
-          "Published a territorial platform covering concept, interface, content modeling and full-stack implementation with Next.js 16, React 19, TypeScript, Tailwind, Leaflet and Supabase/PostgreSQL with RLS.",
-          "Delivered experiences, a map, registration of initiatives and requests with protocol and export to text, JSON and PDF, an observatory, technical SEO and redirects from the previous WordPress site.",
-          "Published on Vercel at caminhosdemambucaba.live."
+          "Designed and published a full-stack territorial platform with Next.js 16, React 19, TypeScript, Leaflet and Supabase/PostgreSQL with RLS.",
+          "Implemented experiences, a map, initiative and request submissions with protocol numbers, and text, JSON and PDF exports.",
+          "Live on Vercel at caminhosdemambucaba.live."
         ]
       }
     },
     {
-      "name": "Goomer Menu API",
-      "status": { "pt": "MVP concluído · execução local · sem deploy", "en": "MVP completed · runs locally · no deployment" },
+      "name": "Open Megazord",
+      "status": { "pt": "Open source · em desenvolvimento", "en": "Open source · in development" },
       "bullets": {
         "pt": [
-          "Implementei API REST de cardápio com produtos e promoções por horário em TypeScript, Fastify, Node.js e PostgreSQL 16.",
-          "Apliquei SQL puro com Prisma apenas para migrations, TypeBox, transações manuais, arquitetura em camadas, testes com Vitest e Docker Compose.",
-          "Não há autenticação nem paginação na API."
+          "Criei uma configuração modular para OpenCode com catálogo de plugins, MCPs, skills e agentes organizados em perfis compatíveis.",
+          "Implementei manifests JSON, regras de compatibilidade e instalador em modo seguro com dry-run.",
+          "Documentei limites e roadmap; merge automático completo ainda não está implementado."
         ],
         "en": [
-          "Implemented a REST menu API with products and time-based promotions using TypeScript, Fastify, Node.js and PostgreSQL 16.",
-          "Applied plain SQL with Prisma only for migrations, TypeBox, manual transactions, layered architecture, Vitest tests and Docker Compose.",
-          "The API has no authentication and no pagination."
+          "Created a modular OpenCode setup with a catalog of plugins, MCPs, skills and agents organized into compatible profiles.",
+          "Implemented JSON manifests, compatibility rules and a safe-mode installer with dry-run.",
+          "Documented current limits and roadmap; full automatic merging is not implemented yet."
         ]
       }
     },
     {
-      "name": "Mini Kanban Veritas",
-      "status": { "pt": "MVP concluído", "en": "MVP completed" },
+      "name": "Guaiamu",
+      "status": { "pt": "MVP demonstrável · sem backend obrigatório", "en": "Demonstrable MVP · no required backend" },
       "bullets": {
         "pt": [
-          "Implementei API em Go com Chi e interface em React/TypeScript.",
-          "Incluí Docker, testes de backend e alternativa de teclado ao drag-and-drop."
+          "Desenvolvi um guia mobile-first para experiências náuticas, guias locais e travessias em Angra dos Reis e Ilha Grande.",
+          "Implementei busca, filtros, mapa ilustrado, roteiro editável e áreas de comunidade, negócios e pacotes.",
+          "A demonstração usa dados curados e estado local; autenticação, pagamentos e mensagens reais não estão implementados."
         ],
         "en": [
-          "Implemented a Go API with Chi and a React/TypeScript interface.",
-          "Included Docker, backend tests and a keyboard alternative to drag-and-drop."
+          "Built a mobile-first guide for nautical experiences, local guides and crossings in Angra dos Reis and Ilha Grande.",
+          "Implemented search, filters, an illustrated map, editable itineraries and community, business and package areas.",
+          "The demo uses curated data and local state; authentication, payments and real messaging are not implemented."
+        ]
+      }
+    },
+    {
+      "name": "New Horizon",
+      "status": { "pt": "MVP demonstrável · integrações em roadmap", "en": "Demonstrable MVP · integrations on roadmap" },
+      "bullets": {
+        "pt": [
+          "Concebi uma experiência para organizar oportunidades de licitação e tornar editais mais compreensíveis.",
+          "Implementei extração e revisão de dados de PDFs, checklist, estrutura de pastas e geração local de planilhas.",
+          "As rotas de API usam dados simulados; integração com PNCP e backend real permanecem no roadmap."
+        ],
+        "en": [
+          "Designed an experience to organize procurement opportunities and make tender notices easier to understand.",
+          "Implemented PDF data extraction and review, checklists, folder structures and local spreadsheet generation.",
+          "API routes use simulated data; PNCP integration and a real backend remain on the roadmap."
+        ]
+      }
+    },
+    {
+      "name": "Vending Machine",
+      "status": { "pt": "MVP em laboratório", "en": "MVP in the lab" },
+      "bullets": {
+        "pt": [
+          "Estruturei um cockpit SaaS multi-tenant para contexto comercial, leads, conversas e reuniões com Next.js, TypeScript e Supabase.",
+          "Modelei isolamento de dados por tenant com políticas RLS e separação entre painel do cliente e administração.",
+          "O agente autônomo e as integrações outbound ainda não estão ativos; o projeto mantém decisões em aberto documentadas."
+        ],
+        "en": [
+          "Built the foundation of a multi-tenant SaaS cockpit for sales context, leads, conversations and meetings with Next.js, TypeScript and Supabase.",
+          "Modeled tenant data isolation with RLS policies and separated customer and admin areas.",
+          "The autonomous agent and outbound integrations are not active; open decisions are documented."
         ]
       }
     },
@@ -130,14 +148,30 @@
       }
     },
     {
-      "name": "Itera",
+      "name": "Goomer Menu API",
+      "status": { "pt": "MVP local · sem deploy", "en": "Local MVP · no deployment" },
+      "bullets": {
+        "pt": [
+          "Implementei API REST de cardápio com produtos e promoções por horário em TypeScript, Fastify, Node.js e PostgreSQL 16.",
+          "Apliquei SQL puro, TypeBox, transações manuais, arquitetura em camadas, testes Vitest e Docker Compose."
+        ],
+        "en": [
+          "Implemented a REST menu API with products and time-based promotions using TypeScript, Fastify, Node.js and PostgreSQL 16.",
+          "Applied plain SQL, TypeBox, manual transactions, layered architecture, Vitest tests and Docker Compose."
+        ]
+      }
+    },
+    {
+      "name": "Mini Kanban Veritas",
       "status": { "pt": "MVP concluído", "en": "MVP completed" },
       "bullets": {
         "pt": [
-          "Implementei companion web de MMORPG com regras auditáveis em React 19, TypeScript, Vite e Sass."
+          "Implementei API em Go com Chi e interface em React/TypeScript.",
+          "Incluí Docker, testes de backend e alternativa de teclado ao drag-and-drop."
         ],
         "en": [
-          "Implemented an MMORPG companion web app with auditable rules in React 19, TypeScript, Vite and Sass."
+          "Implemented a Go API with Chi and a React/TypeScript interface.",
+          "Included Docker, backend tests and a keyboard alternative to drag-and-drop."
         ]
       }
     }
@@ -146,17 +180,15 @@
     "pt": [
       { "group": "Linguagens", "items": ["TypeScript", "JavaScript", "Go", "SQL"] },
       { "group": "Front-end", "items": ["React", "Next.js", "HTML", "CSS/Sass"] },
-      { "group": "Back-end e dados", "items": ["Node.js", "Fastify", "PostgreSQL", "MySQL", "Prisma", "Supabase", "APIs REST"] },
-      { "group": "Ferramentas", "items": ["Docker", "Docker Compose", "Git/GitHub", "n8n", "Vercel", "Excel/planilhas", "Salesforce (nível júnior: catálogo e interface)"] },
-      { "group": "Atuação", "items": ["Suporte de 1º nível", "Atendimento presencial, telefônico e de salão", "Vendas B2B e carteira de clientes", "Controle de estoque", "Prestação de contas", "Licitações (do edital à entrega)"] },
+      { "group": "Back-end e dados", "items": ["Node.js", "Fastify", "Express", "PostgreSQL", "Supabase", "APIs REST"] },
+      { "group": "Entrega e qualidade", "items": ["Docker", "Git/GitHub", "Vitest", "Vercel"] },
       { "group": "Idiomas", "items": ["Inglês avançado"] }
     ],
     "en": [
       { "group": "Languages", "items": ["TypeScript", "JavaScript", "Go", "SQL"] },
       { "group": "Front-end", "items": ["React", "Next.js", "HTML", "CSS/Sass"] },
-      { "group": "Back-end and data", "items": ["Node.js", "Fastify", "PostgreSQL", "MySQL", "Prisma", "Supabase", "REST APIs"] },
-      { "group": "Tools", "items": ["Docker", "Docker Compose", "Git/GitHub", "n8n", "Vercel", "Excel/spreadsheets", "Salesforce (junior level: catalog and interface)"] },
-      { "group": "Work experience", "items": ["First-level support", "In-person, phone and table-side customer service", "B2B sales and client portfolio", "Inventory control", "Financial accountability", "Public tenders (from notice to delivery)"] },
+      { "group": "Back-end and data", "items": ["Node.js", "Fastify", "Express", "PostgreSQL", "Supabase", "REST APIs"] },
+      { "group": "Delivery and quality", "items": ["Docker", "Git/GitHub", "Vitest", "Vercel"] },
       { "group": "Languages spoken", "items": ["Advanced English"] }
     ]
   },
@@ -220,6 +252,12 @@
         "bullets": [
           "Comecei como Repositor e passei a atuar como Auxiliar de Escritório no CPD, ajustando procedimentos e conferindo dados."
         ]
+      },
+      {
+        "title": "Suporte de TI — Virtua Max Comunicação (20/07/2021 a 20/12/2021)",
+        "bullets": [
+          "Diagnostiquei e resolvi problemas em sistemas, equipamentos e infraestrutura; registrei chamados e acompanhei sua resolução."
+        ]
       }
     ],
     "en": [
@@ -264,6 +302,12 @@
         "title": "Poupe Mais Comércio de Alimentos, Volta Redonda/RJ (19 May 2018 – 12 Jul 2021)",
         "bullets": [
           "Started as a stocker and later worked as Office Assistant at the data processing center, adjusting procedures and checking data."
+        ]
+      },
+      {
+        "title": "IT Support — Virtua Max Comunicação (20 Jul 2021 – 20 Dec 2021)",
+        "bullets": [
+          "Diagnosed and resolved systems, equipment and infrastructure issues; logged tickets and followed up on resolutions."
         ]
       }
     ]

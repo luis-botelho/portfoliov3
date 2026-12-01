@@ -66,6 +66,8 @@ export function pageMetadata(
 export const englishStatus: Record<string, string> = {
   'Em produção': 'Live',
   'MVP concluído': 'MVP completed',
+  'MVP demonstrável': 'Demonstrable MVP',
+  'Em desenvolvimento': 'In development',
   'Em construção': 'Under construction',
   Fundação: 'Foundation',
   Laboratório: 'Lab',
