@@ -11,8 +11,8 @@ import styles from '@/app/(pt)/page.module.scss'
 export const metadata = pageMetadata(
   'en',
   '/',
-  'Luis Fellype Botelho | Junior Full-stack Developer',
-  'Junior full-stack developer and Software Engineering student. Projects, certificates, background and resume.'
+  'Luis Fellype Botelho | Full-stack Developer',
+  'Full-stack developer and Software Engineering student building web products, APIs and production-ready platforms.'
 )
 export const revalidate = 21600
 
@@ -23,25 +23,27 @@ export default function HomePage() {
         <section className={styles.hero}>
           <div>
             <p className="eyebrow">
-              Luis Fellype Botelho · Junior Full-stack Developer
+              Luis Fellype Botelho · Full-stack product development
             </p>
-            <h1>Junior Full-stack Developer.</h1>
+            <h1>Full-stack Developer.</h1>
             <p className={styles.statement}>
-              I build digital products for real problems.
+              I build digital products from problem to launch.
             </p>
             <p className={styles.lede}>
-              Software Engineering student at Estácio. Worked as a junior
-              front-end developer at OSF Digital, in IT support, and in customer
-              service, B2B sales and public tender routines.
+              Software Engineering student at Estácio. I build platforms, web
+              applications and APIs, from domain modeling through implementation
+              and deployment — with real projects and clearly documented scope.
             </p>
             <p className={styles.note}>
               React · TypeScript · Next.js · Node.js · Go · PostgreSQL
             </p>
             <div className={styles.actions}>
-              <a className={styles.primary} href={profile.resume} download>
+              <a className={styles.primary} href="#projetos">
+                Explore projects ↗
+              </a>
+              <a href={profile.resume} download>
                 Download resume PDF ↓
               </a>
-              <a href="#projetos">View projects ↗</a>
               <a href={`mailto:${profile.email}`}>Get in touch ↗</a>
             </div>
           </div>
@@ -49,7 +51,7 @@ export default function HomePage() {
             className={styles.profileCard}
             aria-label="Professional summary"
           >
-            <p className="eyebrow">Introduction</p>
+            <p className="eyebrow">Profile</p>
             <p className={styles.monogram} aria-hidden="true">
               LB<span>.</span>
             </p>
@@ -57,11 +59,11 @@ export default function HomePage() {
             <p>{profile.location}</p>
             <dl>
               <div>
-                <dt>Role</dt>
+                <dt>Focus</dt>
                 <dd>
-                  Junior Full-stack Developer
+                  Full-stack development
                   <br />
-                  <span>OSF Digital (2022) · IT support (2021)</span>
+                  <span>Web products · APIs · platforms</span>
                 </dd>
               </div>
               <div>
@@ -139,39 +141,9 @@ export default function HomePage() {
             <Link href="/en/projetos">View all case studies ↗</Link>
           </div>
           <p className={styles.intro}>
-            Completed MVPs, one platform in production and architecture studies,
-            each with what exists and what does not.
+            Published products, open-source tools and demonstrable MVPs. Each
+            case distinguishes what works today from what remains on the roadmap.
           </p>
-          <article
-            className={styles.labHighlight}
-            aria-labelledby="destaque-laboratorio-titulo"
-          >
-            <figure>
-              <Image
-                src="/images/projects/formulario-cover.svg"
-                alt="Editorial illustration of modular fields and step-by-step navigation for the dynamic form lab"
-                width={1600}
-                height={900}
-                sizes="(max-width: 760px) 100vw, 50vw"
-              />
-            </figure>
-            <div>
-              <p className="eyebrow">Highlight / Lab</p>
-              <h3 id="destaque-laboratorio-titulo">Formulário Dinâmico.</h3>
-              <p>
-                HTML, CSS and JavaScript applied to field construction and
-                step-by-step navigation.
-              </p>
-              <ul className={styles.tags}>
-                <li>HTML</li>
-                <li>CSS</li>
-                <li>JavaScript</li>
-              </ul>
-              <Link href="/en/projetos/formulario-dinamico">
-                Explore the lab ↗
-              </Link>
-            </div>
-          </article>
           <div className={styles.projectGrid}>
             {featuredProjects
               .filter((project) => project.slug !== 'caminhos-de-mambucaba')
@@ -182,44 +154,35 @@ export default function HomePage() {
         </section>
         <section className={styles.journey} aria-labelledby="jornada">
           <div>
-            <p className="eyebrow">03 / Background</p>
-            <h2 id="jornada">Technology, operations and customer service.</h2>
+            <p className="eyebrow">03 / Education and practice</p>
+            <h2 id="jornada">A Software Engineering student. A developer in practice.</h2>
             <p>
-              Full dates and roles are on the About page. Here are the facts that
-              support each project.
+              I study Software Engineering at Estácio and apply that training to
+              web products, APIs and platforms with documented scope and decisions.
             </p>
-            <Link href="/en/sobre">View full experience ↗</Link>
+            <Link href="/en/sobre">Explore my education and background ↗</Link>
           </div>
           <ol>
             <li>
-              <span>2021–2022 / Technology</span>
-              <h3>From support to front-end.</h3>
-              <p>
-                First-level support at Virtua Max and junior front-end work at
-                OSF Digital in a Salesforce environment.
-              </p>
+              <span>In progress</span>
+              <h3>Software Engineering</h3>
+              <p>Estácio de Sá University.</p>
             </li>
             <li>
-              <span>Territory and institution</span>
-              <h3>Caminhos de Mambucaba and ICPT.</h3>
-              <p>
-                Published platform, financial management and accountability at
-                ICPT, with institutional coordination with TurisAngra.
-              </p>
+              <span>Focus</span>
+              <h3>Full-stack development</h3>
+              <p>Web applications, APIs and digital products.</p>
             </li>
             <li>
-              <span>2018–2026 / Operations and service</span>
-              <h3>Stores, table service, B2B sales and tenders.</h3>
-              <p>
-                Poupe Mais, Poupe Areal, KAL Atacado 2, Bar do Nelson and public
-                tenders at Rede Fortaco Angraluz since October 2026.
-              </p>
+              <span>Technical transparency</span>
+              <h3>Cases with clear status and limitations</h3>
+              <p>Repositories and project scope are available for review.</p>
             </li>
           </ol>
         </section>
         <section className={styles.stack} aria-labelledby="stack">
           <p className="eyebrow">04 / Skills</p>
-          <h2 id="stack">What I can state.</h2>
+          <h2 id="stack">Technologies I apply in my work.</h2>
           <ul className={styles.tags}>
             {profile.skills.map((item) => (
               <li key={item}>{item}</li>

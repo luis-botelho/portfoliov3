@@ -180,28 +180,191 @@ export const projects: Project[] = [
     },
   },
   {
-    slug: 'itera',
-    name: 'Itera',
-    status: 'MVP concluído',
+    slug: 'open-megazord',
+    name: 'Open Megazord',
+    status: 'Em desenvolvimento',
     featured: true,
-    eyebrow: 'Companion de MMORPG',
+    eyebrow: 'Developer tooling · open source',
     summary:
-      'Companion web de MMORPG com regras auditáveis. MVP concluído.',
-    problem: 'Apresentar regras auditáveis em um companion web de MMORPG.',
-    role: 'Implementação da interface e das regras.',
-    scope: ['Companion web de MMORPG', 'Regras auditáveis'],
-    constraints: ['MVP concluído'],
-    architecture: 'React 19, TypeScript, Vite e Sass.',
-    decisions: 'Manter as regras do companion auditáveis.',
-    validation: 'MVP concluído.',
-    currentState: 'MVP concluído.',
-    limitations: [],
-    stack: ['React 19', 'TypeScript', 'Vite', 'Sass'],
-    repository: 'https://github.com/luis-botelho/itera',
+      'Setup modular para OpenCode que organiza plugins, MCPs, skills e agentes em perfis compatíveis, com conflitos documentados.',
+    problem:
+      'Combinar extensões de um ecossistema crescente sem instalar ferramentas redundantes ou incompatíveis.',
+    role:
+      'Curadoria do ecossistema, modelagem dos manifests e implementação dos perfis e do instalador.',
+    scope: [
+      'Catálogo de plugins, MCPs, skills e agentes',
+      'Perfis core, vibe, builder e mega',
+      'Regras explícitas de compatibilidade',
+      'Instalador com dry-run e modo seguro',
+      'Validação automatizada dos manifests',
+    ],
+    constraints: [
+      'Projeto open source em desenvolvimento',
+      'Merge automático completo ainda está no roadmap',
+    ],
+    architecture:
+      'Manifests JSON como fonte de verdade, perfis configuráveis, scripts Shell e validação contínua no GitHub.',
+    decisions:
+      'Separar o catálogo completo dos perfis de instalação e preservar a configuração opencode.json existente no modo seguro.',
+    validation:
+      'O repositório documenta dry-run, validação de manifests e regras de compatibilidade.',
+    currentState:
+      'Projeto ativo, com perfis e instalador seguro disponíveis no repositório.',
+    limitations: ['O merge automático completo está planejado, não implementado.'],
+    stack: ['Shell', 'JSON', 'GitHub Actions', 'OpenCode'],
+    repository: 'https://github.com/luis-botelho/open-megazord',
     readme: {
-      repository: 'luis-botelho/itera',
+      repository: 'luis-botelho/open-megazord',
       branch: 'main',
       path: 'README.md',
+    },
+    cover: {
+      src: '/images/projects/open-megazord-cover.png',
+      alt: 'Ilustração de módulos de ferramentas de desenvolvimento organizados em perfis compatíveis.',
+      caption: 'Perfis modulares e compatibilidade explícita para o OpenCode.',
+    },
+  },
+  {
+    slug: 'guaiamu-travel-platform',
+    name: 'Guaiamu',
+    status: 'MVP demonstrável',
+    featured: true,
+    eyebrow: 'Produto digital · turismo náutico',
+    summary:
+      'Guia mobile-first para descobrir praias, passeios, guias locais e travessias em Angra dos Reis e Ilha Grande.',
+    problem:
+      'Ajudar visitantes a descobrir experiências náuticas e transformar referências locais em roteiros exploráveis.',
+    role:
+      'Concepção e implementação do MVP frontend-first, da navegação à experiência de descoberta e mapa.',
+    scope: [
+      'Busca e filtros para experiências náuticas',
+      'Mapa ilustrado interativo e roteiro editável',
+      'Conteúdo editorial, perfis de guias e negócios',
+      'Feed comunitário, travessias e pacotes demonstrativos',
+    ],
+    constraints: [
+      'MVP demonstrável com dados curados e interações no navegador',
+      'Sem autenticação, pagamentos ou envio real de mensagens',
+      'Supabase e serviços de mapa são integrações opcionais',
+    ],
+    architecture:
+      'Next.js 14, React 18, TypeScript e Tailwind, com dados curados e integrações opcionais com Supabase/PostGIS e provedores de mapas.',
+    decisions:
+      'Manter a demonstração navegável sem credenciais externas e deixar claros os limites entre fluxos locais e integrações reais.',
+    validation:
+      'O repositório documenta rotas, escopo do MVP e inclui um smoke test para páginas públicas.',
+    currentState:
+      'MVP demonstrável; persistência e ações de usuário são locais, sem backend obrigatório.',
+    limitations: [
+      'Interações de usuário persistem apenas no navegador.',
+      'Não há pagamento, autenticação ou envio real de mensagens.',
+    ],
+    stack: ['Next.js 14', 'React 18', 'TypeScript', 'Tailwind CSS', 'Supabase/PostGIS'],
+    repository: 'https://github.com/luis-botelho/guaiamu-travel-platform',
+    readme: {
+      repository: 'luis-botelho/guaiamu-travel-platform',
+      branch: 'main',
+      path: 'README.md',
+    },
+    cover: {
+      src: '/images/projects/guaiamu-cover.png',
+      alt: 'Ilustração de rota náutica entre ilhas em um mapa estilizado da costa de Angra dos Reis.',
+      caption: 'Descoberta náutica e experiências locais em Angra dos Reis e Ilha Grande.',
+    },
+  },
+  {
+    slug: 'new-horizon',
+    name: 'New Horizon',
+    status: 'MVP demonstrável',
+    featured: true,
+    eyebrow: 'Produto digital · licitações',
+    summary:
+      'Experiência digital para tornar editais públicos mais compreensíveis e organizar o trabalho de quem participa de licitações.',
+    problem:
+      'Reduzir a barreira de entrada criada por editais extensos e processos de licitação difíceis de acompanhar.',
+    role:
+      'Concepção do produto e implementação de um MVP com fluxo de trabalho e ferramentas locais para análise de editais.',
+    scope: [
+      'Fluxo de acompanhamento de oportunidades',
+      'Leitura e revisão de dados extraídos de PDFs',
+      'Geração local de checklist, estrutura de pastas e planilha',
+      'Exportação de arquivos no navegador',
+    ],
+    constraints: [
+      'Aplicação em fase MVP, com dados simulados nas rotas de API',
+      'Sem integração ativa com PNCP ou persistência em banco nesta fase',
+      'Exportação local; o PDF selecionado não é enviado ao servidor',
+    ],
+    architecture:
+      'Next.js App Router, TypeScript, SCSS Modules, Zod e componentes de estado; parsing e exportação executados no navegador.',
+    decisions:
+      'Separar recursos já demonstráveis do roadmap e processar documentos localmente, sem transferir o edital para um servidor.',
+    validation:
+      'O repositório inclui checagem de tipos e testes Vitest para o MVP.',
+    currentState:
+      'MVP em fase demonstrável; integração com fontes públicas e backend real permanecem como próximos passos.',
+    limitations: [
+      'O produto não substitui assessoria jurídica ou financeira.',
+      'As oportunidades não são consultadas em uma fonte de dados ativa nesta versão.',
+    ],
+    stack: ['Next.js', 'TypeScript', 'Zod', 'Vitest', 'PDF.js', 'ExcelJS'],
+    repository: 'https://github.com/luis-botelho/new-horizon',
+    readme: {
+      repository: 'luis-botelho/new-horizon',
+      branch: 'main',
+      path: 'README.md',
+    },
+    cover: {
+      src: '/images/projects/new-horizon-cover.png',
+      alt: 'Ilustração de documentos de licitação organizados em um fluxo digital de trabalho.',
+      caption: 'Do edital à organização do processo de participação.',
+    },
+  },
+  {
+    slug: 'vending-machine',
+    name: 'Vending Machine',
+    status: 'Laboratório',
+    featured: true,
+    eyebrow: 'Produto SaaS · operações comerciais',
+    summary:
+      'Cockpit multi-tenant de vendas para configurar o contexto de uma empresa e acompanhar leads, conversas e reuniões.',
+    problem:
+      'Reunir configuração comercial, acompanhamento de oportunidades e operações do agente em uma experiência de produto.',
+    role:
+      'Concepção do produto e desenvolvimento das áreas do cockpit, com arquitetura preparada para isolamento por tenant.',
+    scope: [
+      'Área de apresentação e autenticação por e-mail',
+      'Cockpit do cliente e painel administrativo',
+      'Banco Supabase com políticas RLS por tenant',
+      'Organização de leads, conversas e reuniões',
+    ],
+    constraints: [
+      'Projeto em laboratório; agente e integrações outbound ainda não têm contrato fechado',
+      'Painel administrativo global por desenho e restrito a usuários autorizados',
+    ],
+    architecture:
+      'Next.js 14, TypeScript e Supabase para autenticação e PostgreSQL, com RLS para isolamento de dados por tenant.',
+    decisions:
+      'Manter a chave de serviço exclusivamente no servidor e separar o acesso do cliente do painel administrativo.',
+    validation:
+      'O repositório registra o estado real, as decisões abertas e os passos necessários para preparar o banco.',
+    currentState:
+      'MVP em laboratório; autenticação, consentimento outbound e motor do agente ainda precisam de contratos definidos.',
+    limitations: [
+      'Agente autônomo não está ativo.',
+      'Requer configuração do projeto Supabase para habilitar as áreas autenticadas.',
+    ],
+    stack: ['Next.js 14', 'TypeScript', 'Supabase Auth', 'PostgreSQL', 'RLS'],
+    repository: 'https://github.com/luis-botelho/vending-machine',
+    readme: {
+      repository: 'luis-botelho/vending-machine',
+      branch: 'main',
+      path: 'README.md',
+    },
+    cover: {
+      src: '/images/projects/vending-machine-cover.png',
+      alt: 'Ilustração de um cockpit de vendas com cartões de leads, conversas e reuniões.',
+      caption: 'Uma experiência centralizada para acompanhar operações comerciais.',
     },
   },
   {
@@ -350,12 +513,15 @@ export const projects: Project[] = [
 
 const solidSlugs = [
   'caminhos-de-mambucaba',
-  'goomer-menu-api',
-  'mini-kanban-veritas',
+  'open-megazord',
+  'guaiamu-travel-platform',
+  'new-horizon',
+  'vending-machine',
   'safeanchor',
-  'itera',
 ]
 const studySlugs = [
+  'goomer-menu-api',
+  'mini-kanban-veritas',
   'formulario-dinamico',
   'lia',
   'lia-operating-system',

@@ -7,7 +7,7 @@ export const metadata = pageMetadata(
   'en',
   '/curriculo',
   'Resume | Luis Fellype Botelho',
-  'Professional resume of Luis Fellype Botelho, Junior Full-stack Developer. PDF and DOCX in Portuguese and English.',
+  'Professional resume of Luis Fellype Botelho, full-stack developer and Software Engineering student. PDF and DOCX in Portuguese and English.',
 )
 
 export default function ResumePage() {
@@ -94,7 +94,7 @@ export default function ResumePage() {
           ))}
         </section>
         <section>
-          <h2>Other experience</h2>
+          <h2>Additional experience</h2>
           {other.en.map((item) => (
             <div className={styles.entry} key={item.title}>
               <h3>{item.title}</h3>

@@ -1,6 +1,8 @@
 export type ProjectStatus =
   | 'Em produção'
   | 'MVP concluído'
+  | 'MVP demonstrável'
+  | 'Em desenvolvimento'
   | 'Fundação'
   | 'Laboratório'
   | 'Legado'

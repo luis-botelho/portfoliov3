@@ -24,15 +24,15 @@ export const certificateRelations: CertificateRelation[] = [
   },
   {
     certificateId: 'blue-2021-components-usestate',
-    projectSlug: 'itera',
+    projectSlug: 'guaiamu-travel-platform',
     reason:
-      'Componentes e estado em React sustentam o formulário e a comparação de rotas.',
+      'Componentes e estado em React estruturam a navegação, os filtros e as experiências interativas do guia.',
   },
   {
     certificateId: 'blue-2021-logica',
-    projectSlug: 'itera',
+    projectSlug: 'guaiamu-travel-platform',
     reason:
-      'Lógica de programação aplicada às regras de elegibilidade e ao ranking determinístico.',
+      'Lógica de programação aplicada aos filtros, roteiros e fluxos de descoberta do MVP.',
   },
   {
     certificateId: 'blue-2021-backend-final',

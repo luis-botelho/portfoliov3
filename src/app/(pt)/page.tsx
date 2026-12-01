@@ -16,25 +16,28 @@ export default function HomePage() {
         <section className={styles.hero}>
           <div>
             <p className="eyebrow">
-              Luis Fellype Botelho · Desenvolvedor Full-stack Júnior
+              Luis Fellype Botelho · Desenvolvedor de produtos web
             </p>
-            <h1>Desenvolvedor Full-stack Júnior.</h1>
+            <h1>Desenvolvedor Full-stack.</h1>
             <p className={styles.statement}>
-              Construo produtos digitais para problemas reais.
+              Construo produtos digitais do problema à publicação.
             </p>
             <p className={styles.lede}>
-              Estudante de Engenharia de Software na Estácio. Atuei como
-              front-end júnior na OSF Digital, em suporte de TI e em atendimento,
-              vendas B2B e rotina de licitações.
+              Estudante de Engenharia de Software na Estácio. Desenvolvo
+              plataformas, aplicações web e APIs, da modelagem de domínio à
+              implementação e publicação — com projetos reais e escopo
+              documentado.
             </p>
             <p className={styles.note}>
               React · TypeScript · Next.js · Node.js · Go · PostgreSQL
             </p>
             <div className={styles.actions}>
-              <a className={styles.primary} href={profile.resume} download>
+              <a className={styles.primary} href="#projetos">
+                Explorar projetos ↗
+              </a>
+              <a href={profile.resume} download>
                 Baixar currículo PDF ↓
               </a>
-              <a href="#projetos">Ver projetos ↗</a>
               <a href={`mailto:${profile.email}`}>Entrar em contato ↗</a>
             </div>
           </div>
@@ -42,7 +45,7 @@ export default function HomePage() {
             className={styles.profileCard}
             aria-label="Resumo profissional"
           >
-            <p className="eyebrow">Apresentação</p>
+            <p className="eyebrow">Perfil</p>
             <p className={styles.monogram} aria-hidden="true">
               LB<span>.</span>
             </p>
@@ -52,9 +55,9 @@ export default function HomePage() {
               <div>
                 <dt>Atuação</dt>
                 <dd>
-                  Desenvolvedor Full-stack Júnior
+                  Desenvolvimento full-stack
                   <br />
-                  <span>OSF Digital (2022) · suporte de TI (2021)</span>
+                  <span>Produtos web · APIs · plataformas</span>
                 </dd>
               </div>
               <div>
@@ -62,7 +65,7 @@ export default function HomePage() {
                 <dd>
                   Engenharia de Software
                   <br />
-                  <span>Estácio · cursando</span>
+                  <span>Estácio · em andamento</span>
                 </dd>
               </div>
               <div>
@@ -70,7 +73,7 @@ export default function HomePage() {
                 <dd>Inglês avançado</dd>
               </div>
             </dl>
-            <Link href="/sobre">Ver trajetória ↗</Link>
+            <Link href="/sobre">Conheça minha trajetória ↗</Link>
           </aside>
         </section>
         <section className={styles.spotlight} aria-labelledby="destaque-titulo">
@@ -134,39 +137,9 @@ export default function HomePage() {
             <Link href="/projetos">Ver todos os cases ↗</Link>
           </div>
           <p className={styles.intro}>
-            MVPs concluídos, uma plataforma em produção e estudos de arquitetura,
-            cada um com o que existe e o que não existe.
+            Produtos publicados, ferramentas open source e MVPs demonstráveis.
+            Cada case diferencia o que já funciona do que ainda está no roadmap.
           </p>
-          <article
-            className={styles.labHighlight}
-            aria-labelledby="destaque-laboratorio-titulo"
-          >
-            <figure>
-              <Image
-                src="/images/projects/formulario-cover.svg"
-                alt="Ilustração editorial de campos modulares e navegação por etapas do Formulário Dinâmico"
-                width={1600}
-                height={900}
-                sizes="(max-width: 760px) 100vw, 50vw"
-              />
-            </figure>
-            <div>
-              <p className="eyebrow">Destaque / Laboratório</p>
-              <h3 id="destaque-laboratorio-titulo">Formulário Dinâmico.</h3>
-              <p>
-                HTML, CSS e JavaScript aplicados à construção de campos e à
-                navegação por etapas.
-              </p>
-              <ul className={styles.tags}>
-                <li>HTML</li>
-                <li>CSS</li>
-                <li>JavaScript</li>
-              </ul>
-              <Link href="/projetos/formulario-dinamico">
-                Ver o laboratório ↗
-              </Link>
-            </div>
-          </article>
           <div className={styles.projectGrid}>
             {featuredProjects
               .filter((project) => project.slug !== 'caminhos-de-mambucaba')
@@ -177,44 +150,35 @@ export default function HomePage() {
         </section>
         <section className={styles.journey} aria-labelledby="jornada">
           <div>
-            <p className="eyebrow">03 / Trajetória</p>
-            <h2 id="jornada">Tecnologia, operação e atendimento.</h2>
+            <p className="eyebrow">03 / Formação e prática</p>
+            <h2 id="jornada">Estudante de Engenharia de Software. Desenvolvedor na prática.</h2>
             <p>
-              Datas e funções completas estão na página Sobre. Aqui ficam os
-              fatos que sustentam cada projeto.
+              Curso Engenharia de Software na Estácio e aplico a formação em
+              produtos web, APIs e plataformas com escopo e decisões documentados.
             </p>
-            <Link href="/sobre">Ver experiência completa ↗</Link>
+            <Link href="/sobre">Conheça minha formação e trajetória ↗</Link>
           </div>
           <ol>
             <li>
-              <span>2021–2022 / Tecnologia</span>
-              <h3>Do suporte ao front-end.</h3>
-              <p>
-                Suporte de 1º nível na Virtua Max e atuação como desenvolvedor
-                front-end júnior na OSF Digital, em ambiente Salesforce.
-              </p>
+              <span>Formação em andamento</span>
+              <h3>Engenharia de Software</h3>
+              <p>Universidade Estácio de Sá.</p>
             </li>
             <li>
-              <span>Território e instituição</span>
-              <h3>Caminhos de Mambucaba e ICPT.</h3>
-              <p>
-                Plataforma publicada, gestão financeira e prestação de contas no
-                ICPT, com articulação institucional junto à TurisAngra.
-              </p>
+              <span>Atuação</span>
+              <h3>Desenvolvimento full-stack</h3>
+              <p>Aplicações web, APIs e produtos digitais.</p>
             </li>
             <li>
-              <span>2018–2026 / Operação e atendimento</span>
-              <h3>Loja, salão, vendas B2B e licitações.</h3>
-              <p>
-                Poupe Mais, Poupe Areal, KAL Atacado 2, Bar do Nelson e licitações
-                na Rede Fortaco Angraluz, desde outubro de 2026.
-              </p>
+              <span>Transparência técnica</span>
+              <h3>Cases com estado real e limitações claras</h3>
+              <p>Repositórios e escopo de cada projeto disponíveis para avaliação.</p>
             </li>
           </ol>
         </section>
         <section className={styles.stack} aria-labelledby="stack">
           <p className="eyebrow">04 / Competências</p>
-          <h2 id="stack">O que posso afirmar.</h2>
+          <h2 id="stack">Tecnologias que aplico nos projetos.</h2>
           <ul className={styles.tags}>
             {profile.skills.map((item) => (
               <li key={item}>{item}</li>

@@ -1,6 +1,5 @@
 import { pageMetadata } from '@/lib/i18n'
 import Link from 'next/link'
-import { ExperienceTimeline } from '@/components/profile/ExperienceTimeline'
 import { profile } from '@/data/profile'
 import { curriculo } from '@/content/curriculo'
 import styles from './page.module.scss'
@@ -9,17 +8,17 @@ export const metadata = pageMetadata(
   'pt',
   '/sobre',
   'Sobre e experiência | Luis Fellype Botelho',
-  'Trajetória de Luis Fellype Botelho: Engenharia de Software na Estácio, OSF Digital, suporte de TI, atendimento, vendas B2B e licitações.',
+  'Conheça a formação em Engenharia de Software, os produtos web e projetos full-stack de Luis Fellype Botelho.',
 )
 
 export default function AboutPage() {
-  const [icpt, osf, virtua] = curriculo.experience
+  const [icpt] = curriculo.experience
 
   return (
     <main id="conteudo" className={styles.main}>
       <header className={styles.hero}>
         <p className="eyebrow">Sobre / Trajetória</p>
-        <h1>Tecnologia com contexto de operação e atendimento.</h1>
+        <h1>Engenharia de software aplicada a produtos digitais.</h1>
         <p>{curriculo.summary.pt}</p>
         <div className={styles.actions}>
           <a className={styles.primary} href={profile.resume} download>
@@ -31,56 +30,48 @@ export default function AboutPage() {
       </header>
       <section className={styles.story} aria-labelledby="tecnologia-titulo">
         <div>
-          <p className="eyebrow">Experiência em tecnologia</p>
-          <h2 id="tecnologia-titulo">O que já fiz com software.</h2>
+          <p className="eyebrow">Produto publicado</p>
+          <h2 id="tecnologia-titulo">Da construção de software à produção.</h2>
         </div>
         <div className={styles.entries}>
-          {[icpt, osf, virtua].map((item) => (
-            <article key={item.company} className={styles.entry}>
-              <p className={styles.meta}>
-                {item.period.pt} · {item.location.pt}
-              </p>
-              <h3>
-                {item.role.pt} — {item.company}
-              </h3>
-              <ul>
-                {item.bullets.pt.map((bullet) => (
-                  <li key={bullet}>{bullet}</li>
-                ))}
-              </ul>
-            </article>
-          ))}
+          <article className={styles.entry}>
+            <p className={styles.meta}>Plataforma territorial · ICPT</p>
+            <h3>Caminhos de Mambucaba</h3>
+            <p>{icpt.bullets.pt[1]}</p>
+            <Link href="/projetos/caminhos-de-mambucaba">Ler o case ↗</Link>
+          </article>
         </div>
       </section>
       <section className={styles.story} aria-labelledby="licitacoes-titulo">
         <div>
-          <p className="eyebrow">Licitações</p>
-          <h2 id="licitacoes-titulo">Rede Fortaco Angraluz.</h2>
+          <p className="eyebrow">Contexto de produto</p>
+          <h2 id="licitacoes-titulo">Experiência prática com licitações.</h2>
         </div>
         <div>
-          <p className={styles.meta}>desde out/2026 · Angra dos Reis</p>
           <p>
-            Ciclo completo: procuro editais, leio e analiso as exigências, monto
-            pasta padronizada com edital, planilha de cotação, provas de preço
-            para exequibilidade, documentos e anexos assinados, participo do
-            pregão e acompanho a entrega da mercadoria. Vendemos materiais de
-            construção a prefeituras.
+            Conhecer o ciclo de editais e participação em pregões também informa
+            o New Horizon. O produto ainda é um MVP demonstrável: não consulta
+            oportunidades em uma integração ativa com o PNCP.
           </p>
         </div>
       </section>
       <section className={styles.story} aria-labelledby="experiencia-titulo">
         <div>
-          <p className="eyebrow">Histórico profissional</p>
-          <h2 id="experiencia-titulo">
-            Atendimento, operação e empreendedorismo.
-          </h2>
+          <p className="eyebrow">Experiência complementar</p>
+          <h2 id="experiencia-titulo">Contexto de usuário, operação e negócio.</h2>
           <p>
-            Do registro mais recente ao início da trajetória. As duas passagens
-            pela KAL aparecem com seus próprios períodos, e a tentativa de
-            agência de turismo aparece como concepção, não como operação.
+            Esta página prioriza produtos de software, formação e projetos
+            publicados; datas e funções completas estão no currículo.
           </p>
         </div>
-        <ExperienceTimeline />
+        <div className={styles.entries}>
+          <p>
+            A experiência anterior inclui desenvolvimento front-end na OSF
+            Digital, suporte técnico, atendimento e operações. Datas, funções e
+            detalhes ficam no currículo completo.
+          </p>
+          <Link href="/curriculo">Consultar currículo completo ↗</Link>
+        </div>
       </section>
       <section className={styles.story} aria-labelledby="formacao-titulo">
         <div>
