@@ -26,6 +26,8 @@ const identity = {
       name: 'Luis Fellype Botelho',
       url: siteUrl,
       jobTitle: profile.title,
+      description: profile.summary,
+      knowsAbout: ['TypeScript', 'Node.js', 'NestJS', 'Python', 'Go', 'PostgreSQL', 'Software Engineering', 'Backend development'],
       sameAs: [
         'https://github.com/luis-botelho',
         'https://linkedin.com/in/luis-botelho',
@@ -60,7 +62,7 @@ export function SiteDocument({
               '@graph': identity['@graph'].map((item) =>
                 item['@type'] === 'WebSite'
                   ? { ...item, inLanguage: ['pt-BR', 'en'] }
-                  : { ...item, jobTitle: english ? englishProfile.title : profile.title },
+                  : { ...item, jobTitle: english ? englishProfile.title : profile.title, description: english ? englishProfile.summary : profile.summary },
               ),
             }).replace(/</g, '\\u003c'),
           }}

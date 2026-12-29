@@ -11,8 +11,8 @@ import styles from '@/app/(pt)/page.module.scss'
 export const metadata = pageMetadata(
   'en',
   '/',
-  'Luis Fellype Botelho | Full-stack Developer',
-  'Full-stack developer and Software Engineering student building web products, APIs and production-ready platforms.'
+  'Luis Fellype Botelho | TypeScript and Backend Developer',
+  'Backend-focused full-stack developer in Angra dos Reis, Brazil. Software projects, TypeScript and Node.js APIs, backend engineering, tests and AI-assisted development.'
 )
 export const revalidate = 21600
 

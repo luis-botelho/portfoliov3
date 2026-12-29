@@ -6,8 +6,8 @@ import styles from './page.module.scss'
 export const metadata = pageMetadata(
   'pt',
   '/projetos',
-  'Projetos | Luis Fellype Botelho',
-  'Produtos publicados, ferramentas open source e MVPs demonstráveis de Luis Fellype Botelho, com escopo e estado atual de cada projeto.',
+  'Projetos de software, APIs e backend | Luis Fellype Botelho',
+  'Cases de engenharia de software: APIs REST, TypeScript, Go, PostgreSQL, ferramentas open source e produtos empresariais com status e decisões verificáveis.',
 )
 
 export default function ProjectsPage() {

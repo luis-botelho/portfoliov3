@@ -7,8 +7,8 @@ import styles from './page.module.scss'
 export const metadata = pageMetadata(
   'pt',
   '/sobre',
-  'Sobre e experiência | Luis Fellype Botelho',
-  'Conheça a formação em Engenharia de Software, os produtos web e projetos full-stack de Luis Fellype Botelho.',
+  'Engenharia de software e experiência profissional | Luis Fellype Botelho',
+  'Trajetória de Luis Fellype Botelho em desenvolvimento backend, TypeScript, operações e compras; projetos empresariais e formação em engenharia de software.',
 )
 
 export default function AboutPage() {

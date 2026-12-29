@@ -12,7 +12,7 @@ test('navegação e rodapé globais também aparecem em cases, currículo e 404'
 
 test('identidade, projetos sólidos, formação e canonical refletem a revisão', async ({ page }) => {
   await page.goto('/')
-  await expect(page).toHaveTitle('Luis Fellype Botelho | Desenvolvedor Full-stack')
+  await expect(page).toHaveTitle('Luis Fellype Botelho | Desenvolvedor TypeScript e Backend')
   const identity = JSON.parse(await page.locator('script[type="application/ld+json"]').innerText())
   expect(identity['@graph'][0].name).toBe('Luis Fellype Botelho')
   expect(identity['@graph'][0].jobTitle).toBe('Desenvolvedor Full-stack com foco em Backend')

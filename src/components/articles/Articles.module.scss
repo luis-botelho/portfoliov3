@@ -100,3 +100,44 @@
     grid-template-columns: 1fr;
   }
 }
+
+.knowledge {
+  max-width: 48rem;
+  margin-inline: auto;
+  overflow-wrap: anywhere;
+}
+
+.knowledge h1 {
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  line-height: 1.12;
+}
+
+.knowledge header,
+.knowledge section {
+  margin-block: 2.5rem;
+}
+
+.knowledge h2 {
+  font-size: clamp(1.45rem, 3vw, 2rem);
+  line-height: 1.3;
+}
+
+.knowledge p,
+.knowledge li {
+  color: $muted;
+  line-height: 1.8;
+  margin-block: 1rem;
+}
+
+.knowledge pre {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  background: #151915;
+  border: 1px solid $line;
+  padding: 1rem;
+  border-radius: .5rem;
+}
+
+.knowledge a {
+  color: #d8774d;
+}

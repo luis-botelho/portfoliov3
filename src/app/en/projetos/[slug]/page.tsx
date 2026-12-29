@@ -6,6 +6,7 @@ import { englishStatus, pageMetadata } from '@/lib/i18n'
 import { getProjectCertificates } from '@/data/certificates'
 import { englishCertificates, englishRelations } from '@/data/certificates.en'
 import Link from 'next/link'
+import { knowledgeArticles } from '@/data/knowledge'
 import styles from '@/app/(pt)/projetos/[slug]/page.module.scss'
 
 const getProject = (slug: string) =>
@@ -24,7 +25,7 @@ export async function generateMetadata({
   return pageMetadata(
     'en',
     `/projetos/${project?.slug ?? ''}`,
-    `${project?.name ?? 'Project'} | Luis Fellype Botelho`,
+    project ? `${project.name} — ${project.eyebrow} | Luis Fellype Botelho` : 'Project | Luis Fellype Botelho',
     project?.summary ?? 'Project not found.',
   )
 }
@@ -37,6 +38,7 @@ export default async function CaseStudy({
   const project = getProject((await params).slug)
   if (!project) notFound()
   const certificates = getProjectCertificates(project.slug)
+  const relatedArticles = knowledgeArticles.filter(article => article.en.related.some(item => item.slug === project.slug))
 
   return (
     <main id="conteudo" className={styles.main}>
@@ -136,6 +138,11 @@ export default async function CaseStudy({
         {project.stack.length > 0 && (
           <CaseSection title="Stack">
             <List items={project.stack} />
+          </CaseSection>
+        )}
+        {relatedArticles.length > 0 && (
+          <CaseSection title="Related articles">
+            <ul>{relatedArticles.map(article => <li key={article.slug}><Link href={`/en/artigos/${article.slug}`}>{article.en.title} ↗</Link></li>)}</ul>
           </CaseSection>
         )}
       </div>

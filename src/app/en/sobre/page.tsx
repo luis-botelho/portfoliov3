@@ -7,8 +7,8 @@ import styles from '@/app/(pt)/sobre/page.module.scss'
 export const metadata = pageMetadata(
   'en',
   '/sobre',
-  'About and experience | Luis Fellype Botelho',
-  'Learn about Luis Fellype Botelho’s Software Engineering studies, web products and full-stack projects.',
+  'Software engineering background | Luis Fellype Botelho',
+  'Luis Fellype Botelho’s background in backend development, TypeScript, operations and procurement; business software projects and engineering studies.',
 )
 
 export default function AboutPage() {
