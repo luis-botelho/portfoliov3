@@ -37,7 +37,7 @@ function findSoffice() {
   ]
   return candidates.find((candidate) => {
     if (candidate === 'soffice') {
-      const probe = spawnSync('where', ['soffice'], { encoding: 'utf8' })
+      const probe = spawnSync('soffice', ['--version'], { encoding: 'utf8' })
       return probe.status === 0
     }
     return existsSync(candidate)
@@ -82,7 +82,9 @@ function bullet(text) {
 function entry({ title, subtitle, period, location, bullets: items = [] }) {
   return [
     run(`${title}${subtitle ? ` — ${subtitle}` : ''}`, { bold: true, break: 0 }),
-    run([period, location].filter(Boolean).join(' · '), { size: BODY }),
+    ...([period, location].filter(Boolean).length
+      ? [run([period, location].filter(Boolean).join(' · '), { size: BODY })]
+      : []),
     ...items.map(bullet),
   ]
 }

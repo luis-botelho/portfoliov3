@@ -96,38 +96,34 @@
     {
       "name": "M&V Pisos",
       "status": {
-        "pt": "Em desenvolvimento e homologação; previsão de lançamento em janeiro de 2027.",
-        "en": "In development and acceptance testing; target launch in January 2027."
+        "pt": "Em homologação · previsão jan/2027",
+        "en": "Acceptance testing · target Jan 2027"
       },
       "bullets": {
         "pt": [
-          "Assumi a evolução do produto na empresa onde trabalho com compras e licitações.",
-          "E-commerce para uma loja de pisos; assumi o desenvolvimento a partir de um protótipo existente. Lançamento previsto para janeiro de 2027.",
-          "Next.js, TypeScript, NestJS, Prisma, PostgreSQL e Docker."
+          "Assumi a evolução de um protótipo de loja para e-commerce de pisos, com catálogo, regras comerciais e jornada de compra.",
+          "Stack: Next.js, NestJS, TypeScript, PostgreSQL, Prisma e Docker."
         ],
         "en": [
-          "I took responsibility for evolving the product at the company where I work in procurement and public tenders.",
-          "E-commerce for a flooring store; I took over development from an existing prototype. Target launch: January 2027.",
-          "Next.js, TypeScript, NestJS, Prisma, PostgreSQL and Docker."
+          "Took over development of a flooring store prototype into an e-commerce product, with a catalog, commercial rules and shopping journey.",
+          "Stack: Next.js, NestJS, TypeScript, PostgreSQL, Prisma and Docker."
         ]
       }
     },
     {
       "name": "na-rota",
       "status": {
-        "pt": "Em homologação e desenvolvimento; previsão de lançamento em janeiro de 2027.",
-        "en": "In development and acceptance testing; target launch in January 2027."
+        "pt": "Em homologação · previsão jan/2027",
+        "en": "Acceptance testing · target Jan 2027"
       },
       "bullets": {
         "pt": [
-          "Concepção, modelagem, implementação e homologação com fluxos de operação real.",
-          "Sistema de entregas de materiais de construção, da organização das entregas à comprovação. Lançamento previsto para janeiro de 2027.",
-          "Next.js, NestJS, TypeScript, PostgreSQL, Prisma e Docker."
+          "Concepção e implementação de sistema de logística para separação, distribuição e comprovação de entregas.",
+          "Stack: Next.js, NestJS, TypeScript, PostgreSQL, Prisma e Docker."
         ],
         "en": [
-          "Product conception, domain modeling, implementation and acceptance testing around real operational workflows.",
-          "Construction material delivery system, from organizing deliveries to recording evidence. Target launch: January 2027.",
-          "Next.js, NestJS, TypeScript, PostgreSQL, Prisma and Docker."
+          "Designed and implemented a logistics system for picking, dispatch and proof of delivery.",
+          "Stack: Next.js, NestJS, TypeScript, PostgreSQL, Prisma and Docker."
         ]
       }
     },
