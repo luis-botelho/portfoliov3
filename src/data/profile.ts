@@ -4,7 +4,7 @@ import { curriculo } from '@/content/curriculo'
 export const profile = {
   name: 'Luis Fellype Botelho',
   shortName: 'Luis Fellype Botelho',
-  title: 'Desenvolvedor Full-stack',
+  title: 'Desenvolvedor Full-stack com foco em Backend',
   location: 'Angra dos Reis, RJ · Brasil',
   email: 'luisfellypebotelho@gmail.com',
   github: 'https://github.com/luis-botelho',
@@ -20,6 +20,9 @@ export const profile = {
     'React',
     'Next.js',
     'Node.js',
+    'NestJS',
+    'Python',
+    'Prisma',
     'Fastify',
     'Express',
     'PostgreSQL',
@@ -59,7 +62,7 @@ export const experience: Experience[] = [
     end: '2026-10-02',
     category: 'Licitações',
     description:
-      'Ciclo do edital à entrega: análise de exigências, pasta padronizada, pregão e acompanhamento da entrega de materiais de construção a prefeituras.',
+      'Ciclo do edital à entrega: análise de exigências, pasta padronizada, pregão e acompanhamento de entregas. Assumi também o desenvolvimento de M&V Pisos e na-rota, com lançamento previsto para janeiro de 2027.',
   },
   {
     company: 'Frade Spot Participações',

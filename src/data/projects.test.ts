@@ -20,14 +20,18 @@ describe('project catalog', () => {
     expect(getProject('mini-kanban-veritas')?.name).toBe('Mini Kanban Veritas')
   })
 
-  it('features current projects and keeps incomplete Itera off the catalog', () => {
-    const featuredSlugs = featuredProjects.map((project) => project.slug)
-
-    expect(featuredSlugs).toContain('open-megazord')
-    expect(featuredSlugs).toContain('guaiamu-travel-platform')
-    expect(featuredSlugs).toContain('new-horizon')
-    expect(featuredSlugs).toContain('vending-machine')
-    expect(getProject('itera')).toBeUndefined()
+  it('features business cases without disclosing private repository links', () => {
+    const slugs = featuredProjects.map(project => project.slug)
+    expect(slugs.slice(0, 3)).toEqual(['caminhos-de-mambucaba', 'mv-pisos', 'na-rota'])
+    for (const slug of ['mv-pisos', 'na-rota']) {
+      expect(getProject(slug)?.status).toBe('Em desenvolvimento')
+      expect(getProject(slug)?.repository).toBeUndefined()
+      expect(getProject(slug)?.readme).toBeUndefined()
+      expect(getProject(slug)?.demo).toBeUndefined()
+    }
+    expect(slugs).toContain('goomer-menu-api')
+    expect(slugs).toContain('mini-kanban-veritas')
+    expect(getProject('itera')).toBeDefined()
   })
 
   it('filters projects by visible status', () => {

@@ -18,6 +18,146 @@ type Translation = Partial<Pick<Project, Translatable | ListKey>> & {
 }
 
 const translations: Record<string, Translation> = {
+"mv-pisos": {
+  "eyebrow": "Business project · E-commerce",
+  "summary": "E-commerce for a flooring store; I took over development from an existing prototype. Target launch: January 2027.",
+  "problem": "Turn an initial prototype into a digital store supporting commercial operations.",
+  "role": "I took responsibility for evolving the product at the company where I work in procurement and public tenders.",
+  "scope": [
+    "Catalog and commercial rules",
+    "Shopping journey and order management",
+    "Catalog and inventory administration"
+  ],
+  "constraints": [
+    "Private repository",
+    "Target launch subject to acceptance"
+  ],
+  "architecture": "Next.js, TypeScript, NestJS, Prisma, PostgreSQL and Docker.",
+  "decisions": "Separate the prototype from the operational foundation; evolve by domain and validate workflows before launch.",
+  "validation": "Foundation and development workflows have undergone automated checks; commercial operations are still being validated.",
+  "currentState": "In development and acceptance testing; target launch in January 2027.",
+  "limitations": [
+    "No confirmed public launch.",
+    "Commercial integrations and operational acceptance remain pending."
+  ],
+  "stack": [
+    "Next.js",
+    "TypeScript",
+    "NestJS",
+    "Prisma",
+    "PostgreSQL",
+    "Docker"
+  ]
+},
+"na-rota": {
+  "eyebrow": "Business project · Logistics",
+  "summary": "Construction material delivery system, from organizing deliveries to recording evidence. Target launch: January 2027.",
+  "problem": "Organize picking, dispatch, tracking and proof of delivery across operational roles.",
+  "role": "Product conception, domain modeling, implementation and acceptance testing around real operational workflows.",
+  "scope": [
+    "Delivery management and operational roles",
+    "Picking and dispatch workflow",
+    "Delivery evidence and history"
+  ],
+  "constraints": [
+    "Private repository",
+    "Target launch subject to acceptance"
+  ],
+  "architecture": "Next.js, NestJS, TypeScript, PostgreSQL, Prisma and Docker.",
+  "decisions": "Model permissions and responsibilities server-side; validate using fictitious data before production.",
+  "validation": "Automated tests and acceptance testing are underway; operational feedback informs adjustments.",
+  "currentState": "In development and acceptance testing; target launch in January 2027.",
+  "limitations": [
+    "Operational acceptance and production use have not been confirmed."
+  ],
+  "stack": [
+    "Next.js",
+    "NestJS",
+    "TypeScript",
+    "PostgreSQL",
+    "Prisma",
+    "Docker"
+  ]
+},
+"itera": {
+  "eyebrow": "Experimental engineering · MMORPG",
+  "summary": "Web companion with explainable recommendations and local deterministic rules.",
+  "problem": "Help players select routes with verifiable criteria.",
+  "role": "Model and implement the interface and eligibility and ranking engine.",
+  "scope": [
+    "Player profiles",
+    "Deterministic ranking",
+    "Explainable recommendations"
+  ],
+  "constraints": [
+    "Small catalog",
+    "No backend or AI"
+  ],
+  "architecture": "React, TypeScript, Vite and Sass.",
+  "decisions": "Keep rules deterministic before adding infrastructure.",
+  "validation": "Scope and criteria are documented in the repository.",
+  "currentState": "Local web MVP.",
+  "limitations": [
+    "Does not perform in-game actions.",
+    "No backend or AI."
+  ],
+  "stack": [
+    "React",
+    "TypeScript",
+    "Vite",
+    "Sass"
+  ]
+},
+"ragnarock": {
+  "eyebrow": "Experimental engineering · Documents",
+  "summary": "Python document-ingestion scanner, the first stage of a future procurement copilot.",
+  "problem": "Organize heterogeneous documents for future information retrieval.",
+  "role": "Implement directory discovery, file validation and classification.",
+  "scope": [
+    "Recursive scanning",
+    "Identification of PDFs, spreadsheets and images"
+  ],
+  "constraints": [
+    "Early stage"
+  ],
+  "architecture": "Python, environment-based configuration and CLI.",
+  "decisions": "Validate ingestion before extraction, embedding and RAG.",
+  "validation": "Scanner documented in the repository.",
+  "currentState": "Early ingestion stage.",
+  "limitations": [
+    "Extraction, embeddings and RAG are not yet implemented."
+  ],
+  "stack": [
+    "Python"
+  ]
+},
+"web3-shield": {
+  "eyebrow": "Experimental engineering · Security",
+  "summary": "Experimental ingestion and risk-analysis pipeline for EVM networks.",
+  "problem": "Explore loosely coupled transaction analysis.",
+  "role": "Implementation and documentation of experimental architecture.",
+  "scope": [
+    "Go ingestion",
+    "Python analysis",
+    "Node.js API"
+  ],
+  "constraints": [
+    "Technical experiment"
+  ],
+  "architecture": "Go, Python, PostgreSQL and Node.js.",
+  "decisions": "Separate ingestion, analysis and querying.",
+  "validation": "Architecture, local execution and tests are documented; articles discuss lessons learned.",
+  "currentState": "Experimental lab, without verified commercial operation.",
+  "limitations": [
+    "No guarantee of fraud prevention or commercial deployment."
+  ],
+  "stack": [
+    "Go",
+    "Python",
+    "PostgreSQL",
+    "Node.js"
+  ]
+},
   'caminhos-de-mambucaba': {
     eyebrow: 'Territorial platform',
     summary:

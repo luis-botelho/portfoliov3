@@ -1,4 +1,6 @@
 import { siteUrl } from '@/lib/site'
+import { profile } from '@/data/profile'
+import { englishProfile } from '@/data/profile.en'
 import { Space_Grotesk, JetBrains_Mono } from 'next/font/google'
 import { Analytics } from '@vercel/analytics/next'
 import { SpeedInsights } from '@vercel/speed-insights/next'
@@ -23,7 +25,9 @@ const identity = {
       '@id': `${siteUrl}/#person`,
       name: 'Luis Fellype Botelho',
       url: siteUrl,
-      jobTitle: 'Desenvolvedor Full-stack',
+      jobTitle: profile.title,
+      description: profile.summary,
+      knowsAbout: ['TypeScript', 'Node.js', 'NestJS', 'Python', 'Go', 'PostgreSQL', 'Software Engineering', 'Backend development'],
       sameAs: [
         'https://github.com/luis-botelho',
         'https://linkedin.com/in/luis-botelho',
@@ -58,7 +62,7 @@ export function SiteDocument({
               '@graph': identity['@graph'].map((item) =>
                 item['@type'] === 'WebSite'
                   ? { ...item, inLanguage: ['pt-BR', 'en'] }
-                  : item,
+                  : { ...item, jobTitle: english ? englishProfile.title : profile.title, description: english ? englishProfile.summary : profile.summary },
               ),
             }).replace(/</g, '\\u003c'),
           }}

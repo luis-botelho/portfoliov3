@@ -24,7 +24,7 @@ export function Header() {
           <Link href={localizedPath(locale, '/sobre')}>
             {english ? 'About' : 'Sobre'}
           </Link>
-          <Link href={localizedPath(locale, '/#artigos')}>
+          <Link href={localizedPath(locale, '/artigos')}>
             {english ? 'Articles' : 'Artigos'}
           </Link>
           <Link href={localizedPath(locale, '/certificados')}>

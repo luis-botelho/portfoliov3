@@ -7,6 +7,7 @@ import { ReadmeViewer } from '@/components/projects/ReadmeViewer'
 import { getProject, projects } from '@/data/projects'
 import { getProjectCertificates } from '@/data/certificates'
 import Link from 'next/link'
+import { knowledgeArticles } from '@/data/knowledge'
 import styles from './page.module.scss'
 
 export function generateStaticParams() {
@@ -22,7 +23,7 @@ export async function generateMetadata({
   return pageMetadata(
     'pt',
     `/projetos/${project?.slug ?? ''}`,
-    project?.name ?? 'Projeto',
+    project ? `${project.name} — ${project.eyebrow} | Luis Fellype Botelho` : 'Projeto | Luis Fellype Botelho',
     project?.summary ?? 'Projeto não encontrado.',
   )
 }
@@ -35,6 +36,7 @@ export default async function CaseStudy({
   const project = getProject((await params).slug)
   if (!project) notFound()
   const certificates = getProjectCertificates(project.slug)
+  const relatedArticles = knowledgeArticles.filter(article => article.pt.related.some(item => item.slug === project.slug))
 
   return (
     <main id="conteudo" className={styles.main}>
@@ -132,6 +134,11 @@ export default async function CaseStudy({
         {project.stack.length > 0 && (
           <CaseSection title="Stack">
             <List items={project.stack} />
+          </CaseSection>
+        )}
+        {relatedArticles.length > 0 && (
+          <CaseSection title="Artigos relacionados">
+            <ul>{relatedArticles.map(article => <li key={article.slug}><Link href={`/artigos/${article.slug}`}>{article.pt.title} ↗</Link></li>)}</ul>
           </CaseSection>
         )}
       </div>

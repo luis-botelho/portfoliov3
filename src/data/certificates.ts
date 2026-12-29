@@ -30,6 +30,12 @@ export const certificateRelations: CertificateRelation[] = [
   },
   {
     certificateId: 'blue-2021-logica',
+    projectSlug: 'itera',
+    reason:
+      'Lógica de programação aplicada às regras determinísticas de elegibilidade e classificação de rotas do MVP.',
+  },
+  {
+    certificateId: 'blue-2021-logica',
     projectSlug: 'guaiamu-travel-platform',
     reason:
       'Lógica de programação aplicada aos filtros, roteiros e fluxos de descoberta do MVP.',

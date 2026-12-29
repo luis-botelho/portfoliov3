@@ -13,6 +13,7 @@ export function pageMetadata(
   path: string,
   title: string,
   description: string,
+  type: 'website' | 'article' = 'website',
 ): Metadata {
   return {
     metadataBase: new URL(siteUrl),
@@ -32,6 +33,7 @@ export function pageMetadata(
         ? { default: title, template: '%s | Luis Fellype Botelho' }
         : { absolute: title },
     description,
+    authors: [{ name: 'Luis Fellype Botelho', url: localizedPath(locale, '/sobre') }],
     robots: { index: process.env.VERCEL_ENV !== 'preview', follow: true },
     alternates: {
       canonical: localizedPath(locale, path),
@@ -44,7 +46,7 @@ export function pageMetadata(
       locale: locale === 'en' ? 'en_US' : 'pt_BR',
       alternateLocale: locale === 'en' ? ['pt_BR'] : ['en_US'],
       siteName: 'Luis Fellype Botelho',
-      type: 'website',
+      type,
       images: [
         {
           url: locale === 'en' ? '/en/opengraph-image' : '/opengraph-image',

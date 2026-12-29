@@ -2,28 +2,40 @@
   "identity": {
     "name": "Luis Fellype Botelho",
     "tagline": {
-      "pt": "Desenvolvedor Full-stack | Produtos web, APIs e plataformas | Engenharia de Software em curso",
-      "en": "Full-stack Developer | Web products, APIs and platforms | Software Engineering student"
+      "pt": "Desenvolvedor Full-stack com foco em Backend | Engenharia de Software em curso",
+      "en": "Backend-focused Full-stack Developer | Software Engineering student"
     },
     "contacts": {
       "phone": "(24) 99277-2357",
       "email": "luisfellypebotelho@gmail.com",
-      "city": { "pt": "Angra dos Reis, RJ", "en": "Angra dos Reis, RJ, Brazil" },
+      "city": {
+        "pt": "Angra dos Reis, RJ",
+        "en": "Angra dos Reis, RJ, Brazil"
+      },
       "linkedin": "linkedin.com/in/luis-botelho",
       "github": "github.com/luis-botelho",
       "site": "luis-botelho.tech"
     }
   },
   "summary": {
-    "pt": "Desenvolvedor full-stack e estudante de Engenharia de Software na Estácio, com atuação na concepção e implementação de produtos web, APIs e plataformas. Publiquei o Caminhos de Mambucaba e desenvolvi projetos com Next.js, React, TypeScript, Node.js, Go e PostgreSQL. Trabalho da modelagem de domínio à interface, dados e publicação. Inglês avançado.",
-    "en": "Full-stack developer and Software Engineering student at Estácio, focused on designing and building web products, APIs and platforms. I published Caminhos de Mambucaba and developed projects with Next.js, React, TypeScript, Node.js, Go and PostgreSQL. My work spans domain modeling, interfaces, data and deployment. Advanced English."
+    "pt": "Desenvolvedor full-stack com foco em backend e estudante de Engenharia de Software na Estácio. Minha experiência em desenvolvimento, suporte, vendas B2B, operações e licitações ajuda a transformar problemas reais de negócio em software. Trabalho com TypeScript, Node.js, Go, Python e PostgreSQL, usando IA como ferramenta de desenvolvimento com revisão, testes e decisões técnicas documentadas. Inglês avançado.",
+    "en": "Backend-focused full-stack developer and Software Engineering student at Estácio. Experience in development, support, B2B sales, operations and procurement helps me turn real business problems into software. I work with TypeScript, Node.js, Go, Python and PostgreSQL, using AI-assisted development with review, tests and documented technical decisions. Advanced English."
   },
   "experience": [
     {
       "company": "ICPT / Caminhos de Mambucaba",
-      "role": { "pt": "Diretor Financeiro", "en": "Finance Director" },
-      "period": { "pt": "Atual", "en": "Current" },
-      "location": { "pt": "Angra dos Reis, RJ", "en": "Angra dos Reis, RJ, Brazil" },
+      "role": {
+        "pt": "Diretor Financeiro",
+        "en": "Finance Director"
+      },
+      "period": {
+        "pt": "Atual",
+        "en": "Current"
+      },
+      "location": {
+        "pt": "Angra dos Reis, RJ",
+        "en": "Angra dos Reis, RJ, Brazil"
+      },
       "bullets": {
         "pt": [
           "Administrei a gestão financeira e a prestação de contas do instituto, com posse formalizada por ata e estatuto.",
@@ -37,9 +49,18 @@
     },
     {
       "company": "OSF Digital",
-      "role": { "pt": "Desenvolvedor Front-End Júnior", "en": "Junior Front-End Developer" },
-      "period": { "pt": "05/01/2022 a 23/06/2022", "en": "05 Jan 2022 – 23 Jun 2022" },
-      "location": { "pt": "São Paulo, SP (remoto)", "en": "São Paulo, SP (remote)" },
+      "role": {
+        "pt": "Desenvolvedor Front-End Júnior",
+        "en": "Junior Front-End Developer"
+      },
+      "period": {
+        "pt": "05/01/2022 a 23/06/2022",
+        "en": "05 Jan 2022 – 23 Jun 2022"
+      },
+      "location": {
+        "pt": "São Paulo, SP (remoto)",
+        "en": "São Paulo, SP (remote)"
+      },
       "bullets": {
         "pt": [
           "Ajustei interfaces em ambiente Salesforce (CRM).",
@@ -55,7 +76,10 @@
   "projects": [
     {
       "name": "Caminhos de Mambucaba",
-      "status": { "pt": "Plataforma em produção", "en": "Platform in production" },
+      "status": {
+        "pt": "Plataforma em produção",
+        "en": "Platform in production"
+      },
       "bullets": {
         "pt": [
           "Concebi e publiquei uma plataforma territorial full-stack com Next.js 16, React 19, TypeScript, Leaflet e Supabase/PostgreSQL com RLS.",
@@ -70,8 +94,45 @@
       }
     },
     {
+      "name": "M&V Pisos",
+      "status": {
+        "pt": "Em homologação · previsão jan/2027",
+        "en": "Acceptance testing · target Jan 2027"
+      },
+      "bullets": {
+        "pt": [
+          "Assumi a evolução de um protótipo de loja para e-commerce de pisos, com catálogo, regras comerciais e jornada de compra.",
+          "Stack: Next.js, NestJS, TypeScript, PostgreSQL, Prisma e Docker."
+        ],
+        "en": [
+          "Took over development of a flooring store prototype into an e-commerce product, with a catalog, commercial rules and shopping journey.",
+          "Stack: Next.js, NestJS, TypeScript, PostgreSQL, Prisma and Docker."
+        ]
+      }
+    },
+    {
+      "name": "na-rota",
+      "status": {
+        "pt": "Em homologação · previsão jan/2027",
+        "en": "Acceptance testing · target Jan 2027"
+      },
+      "bullets": {
+        "pt": [
+          "Concepção e implementação de sistema de logística para separação, distribuição e comprovação de entregas.",
+          "Stack: Next.js, NestJS, TypeScript, PostgreSQL, Prisma e Docker."
+        ],
+        "en": [
+          "Designed and implemented a logistics system for picking, dispatch and proof of delivery.",
+          "Stack: Next.js, NestJS, TypeScript, PostgreSQL, Prisma and Docker."
+        ]
+      }
+    },
+    {
       "name": "Open Megazord",
-      "status": { "pt": "Open source · em desenvolvimento", "en": "Open source · in development" },
+      "status": {
+        "pt": "Open source · em desenvolvimento",
+        "en": "Open source · in development"
+      },
       "bullets": {
         "pt": [
           "Criei uma configuração modular para OpenCode com catálogo de plugins, MCPs, skills e agentes organizados em perfis compatíveis.",
@@ -87,7 +148,10 @@
     },
     {
       "name": "Guaiamu",
-      "status": { "pt": "MVP demonstrável · sem backend obrigatório", "en": "Demonstrable MVP · no required backend" },
+      "status": {
+        "pt": "MVP demonstrável · sem backend obrigatório",
+        "en": "Demonstrable MVP · no required backend"
+      },
       "bullets": {
         "pt": [
           "Desenvolvi um guia mobile-first para experiências náuticas, guias locais e travessias em Angra dos Reis e Ilha Grande.",
@@ -103,7 +167,10 @@
     },
     {
       "name": "New Horizon",
-      "status": { "pt": "MVP demonstrável · integrações em roadmap", "en": "Demonstrable MVP · integrations on roadmap" },
+      "status": {
+        "pt": "MVP demonstrável · integrações em roadmap",
+        "en": "Demonstrable MVP · integrations on roadmap"
+      },
       "bullets": {
         "pt": [
           "Concebi uma experiência para organizar oportunidades de licitação e tornar editais mais compreensíveis.",
@@ -119,7 +186,10 @@
     },
     {
       "name": "Vending Machine",
-      "status": { "pt": "MVP em laboratório", "en": "MVP in the lab" },
+      "status": {
+        "pt": "MVP em laboratório",
+        "en": "MVP in the lab"
+      },
       "bullets": {
         "pt": [
           "Estruturei um cockpit SaaS multi-tenant para contexto comercial, leads, conversas e reuniões com Next.js, TypeScript e Supabase.",
@@ -135,7 +205,10 @@
     },
     {
       "name": "SafeAnchor",
-      "status": { "pt": "MVP concluído · demo web publicada", "en": "MVP completed · web demo published" },
+      "status": {
+        "pt": "MVP concluído · demo web publicada",
+        "en": "MVP completed · web demo published"
+      },
       "bullets": {
         "pt": [
           "Desenvolvi sistema para embarcações, manutenções e inspeções com React 19, Vite, Node.js e Express 5.",
@@ -149,7 +222,10 @@
     },
     {
       "name": "Goomer Menu API",
-      "status": { "pt": "MVP local · sem deploy", "en": "Local MVP · no deployment" },
+      "status": {
+        "pt": "MVP local · sem deploy",
+        "en": "Local MVP · no deployment"
+      },
       "bullets": {
         "pt": [
           "Implementei API REST de cardápio com produtos e promoções por horário em TypeScript, Fastify, Node.js e PostgreSQL 16.",
@@ -163,7 +239,10 @@
     },
     {
       "name": "Mini Kanban Veritas",
-      "status": { "pt": "MVP concluído", "en": "MVP completed" },
+      "status": {
+        "pt": "MVP concluído",
+        "en": "MVP completed"
+      },
       "bullets": {
         "pt": [
           "Implementei API em Go com Chi e interface em React/TypeScript.",
@@ -178,34 +257,148 @@
   ],
   "skills": {
     "pt": [
-      { "group": "Linguagens", "items": ["TypeScript", "JavaScript", "Go", "SQL"] },
-      { "group": "Front-end", "items": ["React", "Next.js", "HTML", "CSS/Sass"] },
-      { "group": "Back-end e dados", "items": ["Node.js", "Fastify", "Express", "PostgreSQL", "Supabase", "APIs REST"] },
-      { "group": "Entrega e qualidade", "items": ["Docker", "Git/GitHub", "Vitest", "Vercel"] },
-      { "group": "Idiomas", "items": ["Inglês avançado"] }
+      {
+        "group": "Linguagens",
+        "items": [
+          "TypeScript",
+          "JavaScript",
+          "Go",
+          "SQL",
+          "Python"
+        ]
+      },
+      {
+        "group": "Front-end",
+        "items": [
+          "React",
+          "Next.js",
+          "HTML",
+          "CSS/Sass"
+        ]
+      },
+      {
+        "group": "Back-end e dados",
+        "items": [
+          "Node.js",
+          "Fastify",
+          "Express",
+          "PostgreSQL",
+          "Supabase",
+          "APIs REST",
+          "NestJS",
+          "Prisma"
+        ]
+      },
+      {
+        "group": "Entrega e qualidade",
+        "items": [
+          "Docker",
+          "Git/GitHub",
+          "Vitest",
+          "Vercel"
+        ]
+      },
+      {
+        "group": "Idiomas",
+        "items": [
+          "Inglês avançado"
+        ]
+      }
     ],
     "en": [
-      { "group": "Languages", "items": ["TypeScript", "JavaScript", "Go", "SQL"] },
-      { "group": "Front-end", "items": ["React", "Next.js", "HTML", "CSS/Sass"] },
-      { "group": "Back-end and data", "items": ["Node.js", "Fastify", "Express", "PostgreSQL", "Supabase", "REST APIs"] },
-      { "group": "Delivery and quality", "items": ["Docker", "Git/GitHub", "Vitest", "Vercel"] },
-      { "group": "Languages spoken", "items": ["Advanced English"] }
+      {
+        "group": "Languages",
+        "items": [
+          "TypeScript",
+          "JavaScript",
+          "Go",
+          "SQL",
+          "Python"
+        ]
+      },
+      {
+        "group": "Front-end",
+        "items": [
+          "React",
+          "Next.js",
+          "HTML",
+          "CSS/Sass"
+        ]
+      },
+      {
+        "group": "Back-end and data",
+        "items": [
+          "Node.js",
+          "Fastify",
+          "Express",
+          "PostgreSQL",
+          "Supabase",
+          "REST APIs",
+          "NestJS",
+          "Prisma"
+        ]
+      },
+      {
+        "group": "Delivery and quality",
+        "items": [
+          "Docker",
+          "Git/GitHub",
+          "Vitest",
+          "Vercel"
+        ]
+      },
+      {
+        "group": "Languages spoken",
+        "items": [
+          "Advanced English"
+        ]
+      }
     ]
   },
   "education": {
     "pt": [
-      { "title": "Engenharia de Software — Universidade Estácio de Sá (cursando)", "detail": "" },
-      { "title": "Desenvolvimento Web e Full-Stack — Blue EdTech (2021)", "detail": "Módulos de 100h com projetos destaque." },
-      { "title": "Boas Práticas de Segurança em Vibe Coding; Segurança e Boas Práticas em Projetos Feitos com Vibe Code — DIO (set/2026)", "detail": "" },
-      { "title": "Ensino médio completo", "detail": "" },
-      { "title": "Inglês avançado", "detail": "" }
+      {
+        "title": "Engenharia de Software — Universidade Estácio de Sá (cursando)",
+        "detail": ""
+      },
+      {
+        "title": "Desenvolvimento Web e Full-Stack — Blue EdTech (2021)",
+        "detail": "Módulos de 100h com projetos destaque."
+      },
+      {
+        "title": "Boas Práticas de Segurança em Vibe Coding; Segurança e Boas Práticas em Projetos Feitos com Vibe Code — DIO (set/2026)",
+        "detail": ""
+      },
+      {
+        "title": "Ensino médio completo",
+        "detail": ""
+      },
+      {
+        "title": "Inglês avançado",
+        "detail": ""
+      }
     ],
     "en": [
-      { "title": "Software Engineering — Estácio de Sá University (in progress)", "detail": "" },
-      { "title": "Web and Full-Stack Development — Blue EdTech (2021)", "detail": "100-hour modules with featured projects." },
-      { "title": "Security Best Practices in Vibe Coding; Security and Best Practices in Vibe-Coded Projects — DIO (Sep 2026)", "detail": "" },
-      { "title": "High school diploma", "detail": "" },
-      { "title": "Advanced English", "detail": "" }
+      {
+        "title": "Software Engineering — Estácio de Sá University (in progress)",
+        "detail": ""
+      },
+      {
+        "title": "Web and Full-Stack Development — Blue EdTech (2021)",
+        "detail": "100-hour modules with featured projects."
+      },
+      {
+        "title": "Security Best Practices in Vibe Coding; Security and Best Practices in Vibe-Coded Projects — DIO (Sep 2026)",
+        "detail": ""
+      },
+      {
+        "title": "High school diploma",
+        "detail": ""
+      },
+      {
+        "title": "Advanced English",
+        "detail": ""
+      }
     ]
   },
   "other": {
@@ -214,16 +407,21 @@
         "title": "Licitações — Rede Fortaco Angraluz, Angra dos Reis (desde out/2026)",
         "bullets": [
           "Busquei editais, analisei exigências e montei pasta padronizada com cotação, provas de preço e anexos assinados.",
-          "Participei do pregão e acompanhei a entrega de materiais de construção a prefeituras."
+          "Participei do pregão e acompanhei a entrega de materiais de construção a prefeituras.",
+          "Assumi também o desenvolvimento de dois projetos empresariais: M&V Pisos e na-rota, ainda em desenvolvimento e homologação."
         ]
       },
       {
         "title": "Atendente de Call Center — Frade Spot Participações S/A (18/05/2026 a 01/07/2026)",
-        "bullets": ["Realizei atendimento telefônico."]
+        "bullets": [
+          "Realizei atendimento telefônico."
+        ]
       },
       {
         "title": "Garçom — Bar do Nelson, Ilha do Cedro, Angra dos Reis (ago/2025 a mai/2026, datas aproximadas; sem carteira assinada)",
-        "bullets": ["Atendi salão de restaurante e bar com alto movimento."]
+        "bullets": [
+          "Atendi salão de restaurante e bar com alto movimento."
+        ]
       },
       {
         "title": "Atendente de Loja — KAL Atacado 2 (Box Atacadista), Angra dos Reis (15/01/2024 a 24/05/2024 e 18/09/2024 a 29/08/2025)",
@@ -233,7 +431,9 @@
       },
       {
         "title": "Repositor — Santa Rita Serviços Prestados, Angra dos Reis (03/10/2023 a 31/10/2023)",
-        "bullets": ["Organizei reposição e conferência de mercadorias."]
+        "bullets": [
+          "Organizei reposição e conferência de mercadorias."
+        ]
       },
       {
         "title": "Encarregado de Loja (atuação como subgerente) — Poupe Areal Comércio de Alimentos, Angra dos Reis (16/02/2023 a 08/09/2023)",
@@ -265,16 +465,21 @@
         "title": "Public tenders — Rede Fortaco Angraluz, Angra dos Reis (since Oct 2026)",
         "bullets": [
           "Searched for notices, reviewed requirements and assembled standard files with quotes, price evidence and signed attachments.",
-          "Took part in bidding and followed delivery of construction materials to city governments."
+          "Took part in bidding and followed delivery of construction materials to city governments.",
+          "I also took responsibility for two business software projects: M&V Pisos and na-rota, still in development and acceptance testing."
         ]
       },
       {
         "title": "Call Center Agent — Frade Spot Participações S/A (18 May 2026 – 01 Jul 2026)",
-        "bullets": ["Provided telephone customer service."]
+        "bullets": [
+          "Provided telephone customer service."
+        ]
       },
       {
         "title": "Waiter — Bar do Nelson, Ilha do Cedro, Angra dos Reis (approx. Aug 2025 – May 2026; no formal registration)",
-        "bullets": ["Served a busy restaurant and bar floor."]
+        "bullets": [
+          "Served a busy restaurant and bar floor."
+        ]
       },
       {
         "title": "Store Attendant — KAL Atacado 2 (Box Atacadista), Angra dos Reis (15 Jan 2024 – 24 May 2024 and 18 Sep 2024 – 29 Aug 2025)",
@@ -284,7 +489,9 @@
       },
       {
         "title": "Stocker — Santa Rita Serviços Prestados, Angra dos Reis (03 Oct 2023 – 31 Oct 2023)",
-        "bullets": ["Organized stock replenishment and goods checking."]
+        "bullets": [
+          "Organized stock replenishment and goods checking."
+        ]
       },
       {
         "title": "Store Manager (acting as assistant manager) — Poupe Areal Comércio de Alimentos, Angra dos Reis (16 Feb 2023 – 08 Sep 2023)",

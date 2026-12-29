@@ -11,8 +11,8 @@ import styles from '@/app/(pt)/page.module.scss'
 export const metadata = pageMetadata(
   'en',
   '/',
-  'Luis Fellype Botelho | Full-stack Developer',
-  'Full-stack developer and Software Engineering student building web products, APIs and production-ready platforms.'
+  'Luis Fellype Botelho | TypeScript and Backend Developer',
+  'Backend-focused full-stack developer in Angra dos Reis, Brazil. Software projects, TypeScript and Node.js APIs, backend engineering, tests and AI-assisted development.'
 )
 export const revalidate = 21600
 
@@ -25,17 +25,15 @@ export default function HomePage() {
             <p className="eyebrow">
               Luis Fellype Botelho · Full-stack product development
             </p>
-            <h1>Full-stack Developer.</h1>
+            <h1>Backend-focused Full-stack Developer.</h1>
             <p className={styles.statement}>
-              I build digital products from problem to launch.
+              I turn real business problems into software.
             </p>
             <p className={styles.lede}>
-              Software Engineering student at Estácio. I build platforms, web
-              applications and APIs, from domain modeling through implementation
-              and deployment — with real projects and clearly documented scope.
+              Software Engineering student at Estácio. I combine experience in operations and procurement with software development, from modeling to delivery, with review, testing and documented decisions.
             </p>
             <p className={styles.note}>
-              React · TypeScript · Next.js · Node.js · Go · PostgreSQL
+              TypeScript · Node.js · NestJS · Python · Go · PostgreSQL
             </p>
             <div className={styles.actions}>
               <a className={styles.primary} href="#projetos">
@@ -61,7 +59,7 @@ export default function HomePage() {
               <div>
                 <dt>Focus</dt>
                 <dd>
-                  Full-stack development
+                  Full-stack development · Backend
                   <br />
                   <span>Web products · APIs · platforms</span>
                 </dd>
@@ -141,8 +139,7 @@ export default function HomePage() {
             <Link href="/en/projetos">View all case studies ↗</Link>
           </div>
           <p className={styles.intro}>
-            Published products, open-source tools and demonstrable MVPs. Each
-            case distinguishes what works today from what remains on the roadmap.
+            Alongside Caminhos de Mambucaba, M&amp;V Pisos and na-rota represent my work on real business projects. Both target a January 2027 launch, subject to acceptance. Each case separates delivery, validation and roadmap.
           </p>
           <div className={styles.projectGrid}>
             {featuredProjects

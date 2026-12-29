@@ -138,6 +138,8 @@ export const englishRelations: Record<string, string> = {
     'React task interfaces: state, editing and workflow organization.',
   'blue-2021-components-usestate:guaiamu-travel-platform':
     'React components and state support navigation, filters and interactive guide experiences.',
+  'blue-2021-logica:itera':
+    'Programming logic applied to the deterministic eligibility and route-ranking rules of the MVP.',
   'blue-2021-logica:guaiamu-travel-platform':
     'Programming logic applied to filters, itineraries and discovery flows in the MVP.',
   'blue-2021-backend-final:safeanchor':
