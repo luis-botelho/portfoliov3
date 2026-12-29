@@ -3,7 +3,7 @@ import { curriculo } from '@/content/curriculo'
 
 export const englishProfile = {
   ...profile,
-  title: 'Full-stack Developer',
+  title: 'Backend-focused Full-stack Developer',
   location: 'Angra dos Reis, RJ, Brazil',
   resume: '/cv/luis-botelho-resume.pdf',
   summary: curriculo.summary.en,
@@ -15,6 +15,9 @@ export const englishProfile = {
     'React',
     'Next.js',
     'Node.js',
+    'NestJS',
+    'Python',
+    'Prisma',
     'Fastify',
     'Express',
     'PostgreSQL',
@@ -40,7 +43,7 @@ const translations: Record<string, Translation> = {
     role: 'Public tenders',
     period: 'since Oct 2026',
     description:
-      'Full tender cycle: notice analysis, standard file, bidding and follow-up of construction material deliveries to city governments.',
+      'Full tender cycle: notice analysis, standard file, bidding and delivery follow-up. I also took responsibility for developing M&V Pisos and na-rota, with target launches in January 2027.',
   },
   'Frade Spot Participações|2026-05-18': {
     role: 'Call Center Agent',

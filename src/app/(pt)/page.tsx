@@ -18,18 +18,15 @@ export default function HomePage() {
             <p className="eyebrow">
               Luis Fellype Botelho · Desenvolvedor de produtos web
             </p>
-            <h1>Desenvolvedor Full-stack.</h1>
+            <h1>Desenvolvedor Full-stack com foco em Backend.</h1>
             <p className={styles.statement}>
-              Construo produtos digitais do problema à publicação.
+              Transformo problemas reais de negócio em software.
             </p>
             <p className={styles.lede}>
-              Estudante de Engenharia de Software na Estácio. Desenvolvo
-              plataformas, aplicações web e APIs, da modelagem de domínio à
-              implementação e publicação — com projetos reais e escopo
-              documentado.
+              Estudante de Engenharia de Software na Estácio. Uno experiência em operações e compras à construção de software, da modelagem à entrega, com revisão, testes e decisões documentadas.
             </p>
             <p className={styles.note}>
-              React · TypeScript · Next.js · Node.js · Go · PostgreSQL
+              TypeScript · Node.js · NestJS · Python · Go · PostgreSQL
             </p>
             <div className={styles.actions}>
               <a className={styles.primary} href="#projetos">
@@ -55,7 +52,7 @@ export default function HomePage() {
               <div>
                 <dt>Atuação</dt>
                 <dd>
-                  Desenvolvimento full-stack
+                  Desenvolvimento full-stack · Backend
                   <br />
                   <span>Produtos web · APIs · plataformas</span>
                 </dd>
@@ -137,8 +134,7 @@ export default function HomePage() {
             <Link href="/projetos">Ver todos os cases ↗</Link>
           </div>
           <p className={styles.intro}>
-            Produtos publicados, ferramentas open source e MVPs demonstráveis.
-            Cada case diferencia o que já funciona do que ainda está no roadmap.
+            Ao lado de Caminhos de Mambucaba, M&amp;V Pisos e na-rota representam minha atuação em projetos empresariais reais. Ambos têm lançamento previsto para janeiro de 2027, sujeito à homologação. Cada case distingue entrega, validação e roadmap.
           </p>
           <div className={styles.projectGrid}>
             {featuredProjects

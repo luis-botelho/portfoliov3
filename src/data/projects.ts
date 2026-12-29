@@ -1,6 +1,169 @@
 import type { Project } from '@/types/project'
 
 export const projects: Project[] = [
+{
+  "slug": "mv-pisos",
+  "name": "M&V Pisos",
+  "status": "Em desenvolvimento",
+  "eyebrow": "Projeto empresarial · E-commerce",
+  "summary": "E-commerce para uma loja de pisos; assumi o desenvolvimento a partir de um protótipo existente. Lançamento previsto para janeiro de 2027.",
+  "problem": "Transformar um protótipo inicial em uma loja digital que apoie a operação comercial.",
+  "role": "Assumi a evolução do produto na empresa onde trabalho com compras e licitações.",
+  "scope": [
+    "Catálogo e regras comerciais",
+    "Jornada de compra e gestão de pedidos",
+    "Administração do catálogo e estoque"
+  ],
+  "constraints": [
+    "Repositório privado",
+    "Lançamento previsto, sujeito à homologação"
+  ],
+  "architecture": "Next.js, TypeScript, NestJS, Prisma, PostgreSQL e Docker.",
+  "decisions": "Separar o protótipo da fundação operacional; evoluir por domínio e validar fluxos antes de lançar.",
+  "validation": "Fundação e fluxos de desenvolvimento submetidos a verificações automatizadas; operação comercial ainda em validação.",
+  "currentState": "Em desenvolvimento e homologação; previsão de lançamento em janeiro de 2027.",
+  "limitations": [
+    "Sem lançamento público confirmado.",
+    "Integrações comerciais e aceite operacional ainda pendentes."
+  ],
+  "stack": [
+    "Next.js",
+    "TypeScript",
+    "NestJS",
+    "Prisma",
+    "PostgreSQL",
+    "Docker"
+  ],
+  "featured": true
+},
+{
+  "slug": "na-rota",
+  "name": "na-rota",
+  "status": "Em desenvolvimento",
+  "eyebrow": "Projeto empresarial · Logística",
+  "summary": "Sistema de entregas de materiais de construção, da organização das entregas à comprovação. Lançamento previsto para janeiro de 2027.",
+  "problem": "Organizar separação, distribuição, acompanhamento e comprovação de entregas entre os participantes da operação.",
+  "role": "Concepção, modelagem, implementação e homologação com fluxos de operação real.",
+  "scope": [
+    "Gestão de entregas e perfis operacionais",
+    "Fluxo de separação e distribuição",
+    "Registro de evidências e histórico da entrega"
+  ],
+  "constraints": [
+    "Repositório privado",
+    "Lançamento previsto, sujeito à homologação"
+  ],
+  "architecture": "Next.js, NestJS, TypeScript, PostgreSQL, Prisma e Docker.",
+  "decisions": "Modelar permissões e responsabilidades no servidor; validar o fluxo com dados fictícios antes de produção.",
+  "validation": "Testes automatizados e homologação em andamento; feedback operacional orienta os ajustes.",
+  "currentState": "Em homologação e desenvolvimento; previsão de lançamento em janeiro de 2027.",
+  "limitations": [
+    "Aceite operacional e uso em produção ainda não confirmados."
+  ],
+  "stack": [
+    "Next.js",
+    "NestJS",
+    "TypeScript",
+    "PostgreSQL",
+    "Prisma",
+    "Docker"
+  ],
+  "featured": true
+},
+{
+  "slug": "itera",
+  "name": "Itera",
+  "status": "MVP concluído",
+  "eyebrow": "Engenharia experimental · MMORPG",
+  "summary": "Companion web com recomendações explicáveis e regras determinísticas locais.",
+  "problem": "Ajudar jogadores a escolher rotas com critérios verificáveis.",
+  "role": "Modelagem e implementação da interface e do motor de elegibilidade e classificação.",
+  "scope": [
+    "Perfis de jogador",
+    "Ranking determinístico",
+    "Recomendações justificadas"
+  ],
+  "constraints": [
+    "Catálogo pequeno",
+    "Sem backend ou IA"
+  ],
+  "architecture": "React, TypeScript, Vite e Sass.",
+  "decisions": "Manter regras determinísticas antes de adicionar infraestrutura.",
+  "validation": "Escopo e critérios documentados no repositório.",
+  "currentState": "MVP web local.",
+  "limitations": [
+    "Não executa ações no jogo.",
+    "Não possui backend ou IA."
+  ],
+  "stack": [
+    "React",
+    "TypeScript",
+    "Vite",
+    "Sass"
+  ],
+  "repository": "https://github.com/luis-botelho/itera",
+  "featured": false
+},
+{
+  "slug": "ragnarock",
+  "name": "Ragnarock",
+  "status": "Laboratório",
+  "eyebrow": "Engenharia experimental · Documentos",
+  "summary": "Scanner Python para ingestão de documentos, primeira etapa de um futuro copiloto de licitações.",
+  "problem": "Organizar documentos heterogêneos para futura recuperação de informações.",
+  "role": "Implementação da descoberta, validação e classificação de arquivos.",
+  "scope": [
+    "Varredura recursiva",
+    "Identificação de PDFs, planilhas e imagens"
+  ],
+  "constraints": [
+    "Fase inicial"
+  ],
+  "architecture": "Python, configuração por ambiente e CLI.",
+  "decisions": "Validar ingestão antes de extração, vetorização e RAG.",
+  "validation": "Scanner documentado no repositório.",
+  "currentState": "Fase inicial de ingestão.",
+  "limitations": [
+    "Extração, embeddings e RAG ainda não implementados."
+  ],
+  "stack": [
+    "Python"
+  ],
+  "repository": "https://github.com/luis-botelho/ragnarock",
+  "featured": false
+},
+{
+  "slug": "web3-shield",
+  "name": "Web3 Shield",
+  "status": "Laboratório",
+  "eyebrow": "Engenharia experimental · Segurança",
+  "summary": "Experimento de ingestão e análise de risco para redes EVM.",
+  "problem": "Explorar uma esteira desacoplada de análise de transações.",
+  "role": "Implementação e documentação de arquitetura experimental.",
+  "scope": [
+    "Ingestão Go",
+    "Análise Python",
+    "API Node.js"
+  ],
+  "constraints": [
+    "Experimento técnico"
+  ],
+  "architecture": "Go, Python, PostgreSQL e Node.js.",
+  "decisions": "Separar ingestão, análise e consulta.",
+  "validation": "Arquitetura, execução local e testes documentados; artigos descrevem o aprendizado.",
+  "currentState": "Laboratório experimental, sem operação comercial verificada.",
+  "limitations": [
+    "Sem garantia de prevenção de fraude ou implantação comercial."
+  ],
+  "stack": [
+    "Go",
+    "Python",
+    "PostgreSQL",
+    "Node.js"
+  ],
+  "repository": "https://github.com/luis-botelho/web3-shield",
+  "featured": false
+},
   {
     slug: 'caminhos-de-mambucaba',
     name: 'Caminhos de Mambucaba',
@@ -209,7 +372,7 @@ export const projects: Project[] = [
     validation:
       'O repositório documenta dry-run, validação de manifests e regras de compatibilidade.',
     currentState:
-      'Projeto ativo, com perfis e instalador seguro disponíveis no repositório.',
+      'Projeto ativo, com perfis e instalador seguro disponíveis. A evolução para uma central multiagente está em desenvolvimento, sem orquestração completa validada.',
     limitations: ['O merge automático completo está planejado, não implementado.'],
     stack: ['Shell', 'JSON', 'GitHub Actions', 'OpenCode'],
     repository: 'https://github.com/luis-botelho/open-megazord',
@@ -512,23 +675,13 @@ export const projects: Project[] = [
 ]
 
 const solidSlugs = [
-  'caminhos-de-mambucaba',
-  'open-megazord',
-  'guaiamu-travel-platform',
-  'new-horizon',
-  'vending-machine',
-  'safeanchor',
+  'caminhos-de-mambucaba', 'mv-pisos', 'na-rota', 'open-megazord',
+  'goomer-menu-api', 'mini-kanban-veritas', 'safeanchor', 'new-horizon',
 ]
 const studySlugs = [
-  'goomer-menu-api',
-  'mini-kanban-veritas',
-  'formulario-dinamico',
-  'lia',
-  'lia-operating-system',
-  'secureauth-web3',
-  'frostycamp-home',
-  'bluesoul',
-  'jogo-do-humor',
+  'itera', 'ragnarock', 'web3-shield', 'guaiamu-travel-platform', 'vending-machine',
+  'formulario-dinamico', 'lia', 'lia-operating-system', 'secureauth-web3',
+  'frostycamp-home', 'bluesoul', 'jogo-do-humor',
 ]
 export const featuredProjects = solidSlugs.map(
   (slug) => projects.find((project) => project.slug === slug)!,

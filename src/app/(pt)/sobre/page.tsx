@@ -30,7 +30,7 @@ export default function AboutPage() {
       </header>
       <section className={styles.story} aria-labelledby="tecnologia-titulo">
         <div>
-          <p className="eyebrow">Produto publicado</p>
+          <p className="eyebrow">Projetos em destaque</p>
           <h2 id="tecnologia-titulo">Da construção de software à produção.</h2>
         </div>
         <div className={styles.entries}>
@@ -39,6 +39,18 @@ export default function AboutPage() {
             <h3>Caminhos de Mambucaba</h3>
             <p>{icpt.bullets.pt[1]}</p>
             <Link href="/projetos/caminhos-de-mambucaba">Ler o case ↗</Link>
+          </article>
+          <article className={styles.entry}>
+            <p className={styles.meta}>Projeto empresarial · Em desenvolvimento</p>
+            <h3>M&amp;V Pisos</h3>
+            <p>Assumi a evolução de um protótipo da loja para um e-commerce; lançamento previsto para janeiro de 2027, sujeito à homologação.</p>
+            <Link href="/projetos/mv-pisos">Ler o case ↗</Link>
+          </article>
+          <article className={styles.entry}>
+            <p className={styles.meta}>Projeto empresarial · Em homologação</p>
+            <h3>na-rota</h3>
+            <p>Sistema de entregas para a operação da empresa; lançamento previsto para janeiro de 2027, sujeito à homologação.</p>
+            <Link href="/projetos/na-rota">Ler o case ↗</Link>
           </article>
         </div>
       </section>
