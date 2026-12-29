@@ -10,7 +10,7 @@ describe('editorial metadata', () => {
     const metadata = pageMetadata('pt', '/artigos/guide', title, description, 'article')
     expect(metadata.robots).toEqual({ index: true, follow: true })
     expect(metadata.alternates).toEqual({ canonical: '/artigos/guide', languages: { 'pt-BR': '/artigos/guide', en: '/en/artigos/guide', 'x-default': '/artigos/guide' } })
-    expect(metadata.openGraph?.type).toBe('article')
+    expect(metadata.openGraph).toMatchObject({ type: 'article' })
   })
   it('keeps previews out of search without removing alternate links', () => {
     vi.stubEnv('VERCEL_ENV', 'preview')
