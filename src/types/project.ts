@@ -37,4 +37,5 @@ export type Project = {
   demo?: string
   images?: string[]
   featured?: boolean
+  proof?: string[]
 }

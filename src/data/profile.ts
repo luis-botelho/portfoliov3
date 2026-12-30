@@ -12,26 +12,20 @@ export const profile = {
   site: siteUrl,
   resume: '/cv/luis-botelho-curriculo.pdf',
   summary: curriculo.summary.pt,
-  skills: [
+  coreSkills: [
     'TypeScript',
-    'JavaScript',
-    'Go',
-    'SQL',
-    'React',
-    'Next.js',
     'Node.js',
     'NestJS',
-    'Python',
-    'Prisma',
-    'Fastify',
-    'Express',
     'PostgreSQL',
-    'Supabase',
+    'React / Next.js',
     'APIs REST',
+  ],
+  secondarySkills: [
+    'Go',
+    'Python',
     'Docker',
-    'Vitest',
+    'Vitest / testes',
     'Git / GitHub',
-    'Vercel',
     'Inglês avançado',
   ],
 }
@@ -62,7 +56,7 @@ export const experience: Experience[] = [
     end: '2026-10-02',
     category: 'Licitações',
     description:
-      'Ciclo do edital à entrega: análise de exigências, pasta padronizada, pregão e acompanhamento de entregas. Assumi também o desenvolvimento de M&V Pisos e na-rota, com lançamento previsto para janeiro de 2027.',
+      'Ciclo do edital à entrega: análise de exigências, pasta padronizada, pregão e acompanhamento de entregas. Assumi também o desenvolvimento de M&V Pisos e na-rota, hoje em homologação.',
   },
   {
     company: 'Frade Spot Participações',

@@ -10,7 +10,7 @@ type Translatable =
   | 'decisions'
   | 'validation'
   | 'currentState'
-type ListKey = 'scope' | 'constraints' | 'limitations' | 'stack'
+type ListKey = 'scope' | 'constraints' | 'limitations' | 'stack' | 'proof'
 type Translation = Partial<Pick<Project, Translatable | ListKey>> & {
   name?: string
   coverAlt?: string
@@ -20,7 +20,8 @@ type Translation = Partial<Pick<Project, Translatable | ListKey>> & {
 const translations: Record<string, Translation> = {
 "mv-pisos": {
   "eyebrow": "Business project · E-commerce",
-  "summary": "E-commerce for a flooring store; I took over development from an existing prototype. Target launch: January 2027.",
+  "proof": ["Catalog, commercial rules and orders in one workflow", "Catalog and inventory administration", "Operational validation underway, with no confirmed public launch"],
+  "summary": "E-commerce for a flooring store; I took over development from an existing prototype. In acceptance testing.",
   "problem": "Turn an initial prototype into a digital store supporting commercial operations.",
   "role": "I took responsibility for evolving the product at the company where I work in procurement and public tenders.",
   "scope": [
@@ -30,12 +31,12 @@ const translations: Record<string, Translation> = {
   ],
   "constraints": [
     "Private repository",
-    "Target launch subject to acceptance"
+    "In acceptance testing, with no confirmed public launch"
   ],
   "architecture": "Next.js, TypeScript, NestJS, Prisma, PostgreSQL and Docker.",
   "decisions": "Separate the prototype from the operational foundation; evolve by domain and validate workflows before launch.",
   "validation": "Foundation and development workflows have undergone automated checks; commercial operations are still being validated.",
-  "currentState": "In development and acceptance testing; target launch in January 2027.",
+  "currentState": "In development and acceptance testing.",
   "limitations": [
     "No confirmed public launch.",
     "Commercial integrations and operational acceptance remain pending."
@@ -51,7 +52,8 @@ const translations: Record<string, Translation> = {
 },
 "na-rota": {
   "eyebrow": "Business project · Logistics",
-  "summary": "Construction material delivery system, from organizing deliveries to recording evidence. Target launch: January 2027.",
+  "proof": ["Picking, dispatch and proof of delivery in one system", "Permissions and responsibilities modeled server-side", "Automated tests and acceptance testing with operational feedback"],
+  "summary": "Construction material delivery system, from organizing deliveries to recording evidence. In acceptance testing.",
   "problem": "Organize picking, dispatch, tracking and proof of delivery across operational roles.",
   "role": "Product conception, domain modeling, implementation and acceptance testing around real operational workflows.",
   "scope": [
@@ -61,12 +63,12 @@ const translations: Record<string, Translation> = {
   ],
   "constraints": [
     "Private repository",
-    "Target launch subject to acceptance"
+    "In acceptance testing, with no confirmed public launch"
   ],
   "architecture": "Next.js, NestJS, TypeScript, PostgreSQL, Prisma and Docker.",
   "decisions": "Model permissions and responsibilities server-side; validate using fictitious data before production.",
   "validation": "Automated tests and acceptance testing are underway; operational feedback informs adjustments.",
-  "currentState": "In development and acceptance testing; target launch in January 2027.",
+  "currentState": "In development and acceptance testing.",
   "limitations": [
     "Operational acceptance and production use have not been confirmed."
   ],
@@ -159,7 +161,10 @@ const translations: Record<string, Translation> = {
   ]
 },
   'caminhos-de-mambucaba': {
+    coverAlt: 'Published homepage of Caminhos de Mambucaba, a territorial platform with a map and local experiences',
+    coverCaption: 'Published product interface at caminhosdemambucaba.live.',
     eyebrow: 'Territorial platform',
+    proof: ["Published at caminhosdemambucaba.live", "Requests with protocol numbers and text, JSON and PDF export", "Next.js 16, React 19 and Supabase/PostgreSQL with RLS"],
     summary:
       'Territorial platform in production, with an MVP published at caminhosdemambucaba.live.',
     problem:
@@ -192,6 +197,7 @@ const translations: Record<string, Translation> = {
   },
   'goomer-menu-api': {
     eyebrow: 'Menu API',
+    proof: ["Products and time-based promotions in a REST API", "Plain SQL, manual transactions and layered architecture", "Vitest unit tests and Docker Compose"],
     summary:
       'REST menu API with products and time-based promotions. Completed MVP, running locally and with no deployment.',
     problem: 'Represent products and time-based promotions in a menu API.',
@@ -226,6 +232,7 @@ const translations: Record<string, Translation> = {
   },
   'mini-kanban-veritas': {
     eyebrow: 'API and interface',
+    proof: ["Go API with Chi and a React/TypeScript interface", "Backend tests and Docker-based execution", "Keyboard alternative to drag-and-drop"],
     summary:
       'Go API with Chi, React/TypeScript interface, Docker, backend tests and a keyboard alternative to drag-and-drop. Completed MVP.',
     problem:
@@ -248,6 +255,7 @@ const translations: Record<string, Translation> = {
   },
   safeanchor: {
     eyebrow: 'Boats and inspections',
+    proof: ["Published web demo", "Boats, maintenance and inspections modeled in the domain", "React 19/Vite interface and Node.js/Express 5 API"],
     summary:
       'System for boats, maintenance and inspections. Completed MVP, with a published web demo.',
     problem: 'Organize boats, maintenance and inspections in a web system.',
@@ -279,6 +287,7 @@ const translations: Record<string, Translation> = {
   },
   'open-megazord': {
     eyebrow: 'Developer tooling · open source',
+    proof: ["JSON manifests as the source of truth", "Installer with dry-run and safe mode", "Explicit compatibility rules across profiles"],
     summary:
       'Modular OpenCode setup that organizes plugins, MCPs, skills and agents into compatible profiles, with conflicts documented.',
     problem:
@@ -349,6 +358,7 @@ const translations: Record<string, Translation> = {
   },
   'new-horizon': {
     eyebrow: 'Digital product · public procurement',
+    proof: ["About 6,500 lines of TS/TSX", "17 Vitest test files", "Next.js 15 and React 19, with local PDF processing"],
     summary:
       'Digital experience to make public tenders easier to understand and organize the work of participating businesses.',
     problem:
@@ -367,11 +377,11 @@ const translations: Record<string, Translation> = {
       'Local export; selected PDFs are not uploaded to the server',
     ],
     architecture:
-      'Next.js App Router, TypeScript, SCSS Modules, Zod and state components; parsing and export run in the browser.',
+      'Next.js 15, React 19, TypeScript, SCSS Modules and Zod; parsing and export run in the browser.',
     decisions:
       'Separate demonstrable features from the roadmap and process documents locally without transferring the notice to a server.',
     validation:
-      'The repository includes type checking and Vitest tests for the MVP.',
+      'About 6,500 lines of TS/TSX and 17 Vitest test files, plus type checking.',
     currentState:
       'MVP in demonstrable phase; public-source integration and a real backend remain future steps.',
     limitations: [
@@ -472,24 +482,24 @@ const translations: Record<string, Translation> = {
   },
   'secureauth-web3': {
     eyebrow: 'Lab',
-    summary: 'Laboratory project kept among the studies.',
+    summary: 'An older Web3 authentication study with no documented product scope.',
     currentState: 'Laboratory project.',
   },
   'frostycamp-home': {
-    eyebrow: 'Legacy',
-    summary: 'Legacy project.',
-    currentState: 'Legacy project.',
+    eyebrow: 'Archive · landing page',
+    summary: 'An older React landing page, kept as a record of my initial training.',
+    currentState: 'Kept only in the project archive.',
   },
   bluesoul: {
-    eyebrow: 'Legacy',
-    summary: 'Legacy project.',
-    currentState: 'Legacy project.',
+    eyebrow: 'Archive · narrative study',
+    summary: 'An older narrative study, kept in the archive with no current product scope.',
+    currentState: 'Kept only in the project archive.',
   },
   'jogo-do-humor': {
     name: 'Mood Game',
-    eyebrow: 'Legacy',
-    summary: 'Legacy project.',
-    currentState: 'Legacy project.',
+    eyebrow: 'Archive · HTML, CSS and JavaScript',
+    summary: 'An older mood-switching exercise built with HTML, CSS and JavaScript.',
+    currentState: 'Kept only in the project archive.',
   },
 }
 
@@ -503,7 +513,7 @@ const textKeys: Translatable[] = [
   'validation',
   'currentState',
 ]
-const listKeys: ListKey[] = ['scope', 'constraints', 'limitations', 'stack']
+const listKeys: ListKey[] = ['scope', 'constraints', 'limitations', 'stack', 'proof']
 
 function localize(project: Project): Project {
   const translation = translations[project.slug] ?? {}

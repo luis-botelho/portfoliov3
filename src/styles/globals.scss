@@ -1,21 +1,25 @@
-@use '@/styles/tokens' as *;
-@use '@/styles/reset';
+@use "@/styles/tokens" as *;
+@use "@/styles/reset";
 
 :root {
   color-scheme: dark;
 }
+
 body {
   font-family: var(--font-space-grotesk), sans-serif;
   line-height: 1.5;
 }
+
 ::selection {
   background: $terracotta;
   color: $ink;
 }
+
 :focus-visible {
   outline: 2px solid $terracotta;
   outline-offset: 4px;
 }
+
 .skip-link {
   position: fixed;
   left: 1rem;
@@ -25,25 +29,40 @@ body {
   background: $terracotta;
   color: $ink;
 }
+
 .skip-link:focus {
   top: 1rem;
 }
+
 .eyebrow {
   color: $terracotta;
   font:
-    0.72rem var(--font-jetbrains-mono),
+    0.78rem var(--font-jetbrains-mono),
     monospace;
   text-transform: uppercase;
   letter-spacing: 0.12em;
 }
 
 @media (prefers-reduced-motion: reduce) {
-  html { scroll-behavior: auto; }
+  html {
+    scroll-behavior: auto;
+  }
 }
 
 @media print {
-  :root { color-scheme: light; background: #fff; }
-  body { background: #fff; color: #17251e; }
+  :root {
+    color-scheme: light;
+    background: #fff;
+  }
+
+  body {
+    background: #fff;
+    color: #17251e;
+  }
 }
 
-@media print { .site-chrome { display: none !important; } }
+@media print {
+  .site-chrome {
+    display: none !important;
+  }
+}

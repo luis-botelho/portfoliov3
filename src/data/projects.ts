@@ -6,7 +6,7 @@ export const projects: Project[] = [
   "name": "M&V Pisos",
   "status": "Em desenvolvimento",
   "eyebrow": "Projeto empresarial · E-commerce",
-  "summary": "E-commerce para uma loja de pisos; assumi o desenvolvimento a partir de um protótipo existente. Lançamento previsto para janeiro de 2027.",
+  "summary": "E-commerce para uma loja de pisos; assumi o desenvolvimento a partir de um protótipo existente. Em homologação.",
   "problem": "Transformar um protótipo inicial em uma loja digital que apoie a operação comercial.",
   "role": "Assumi a evolução do produto na empresa onde trabalho com compras e licitações.",
   "scope": [
@@ -16,12 +16,12 @@ export const projects: Project[] = [
   ],
   "constraints": [
     "Repositório privado",
-    "Lançamento previsto, sujeito à homologação"
+    "Em homologação, sem lançamento público confirmado"
   ],
   "architecture": "Next.js, TypeScript, NestJS, Prisma, PostgreSQL e Docker.",
   "decisions": "Separar o protótipo da fundação operacional; evoluir por domínio e validar fluxos antes de lançar.",
   "validation": "Fundação e fluxos de desenvolvimento submetidos a verificações automatizadas; operação comercial ainda em validação.",
-  "currentState": "Em desenvolvimento e homologação; previsão de lançamento em janeiro de 2027.",
+  "currentState": "Em desenvolvimento e homologação.",
   "limitations": [
     "Sem lançamento público confirmado.",
     "Integrações comerciais e aceite operacional ainda pendentes."
@@ -34,14 +34,19 @@ export const projects: Project[] = [
     "PostgreSQL",
     "Docker"
   ],
-  "featured": true
+  "featured": true,
+  "proof": [
+    "Catálogo, regras comerciais e pedidos em um único fluxo",
+    "Administração de catálogo e estoque",
+    "Validação operacional em andamento, sem lançamento público confirmado"
+  ]
 },
 {
   "slug": "na-rota",
   "name": "na-rota",
   "status": "Em desenvolvimento",
   "eyebrow": "Projeto empresarial · Logística",
-  "summary": "Sistema de entregas de materiais de construção, da organização das entregas à comprovação. Lançamento previsto para janeiro de 2027.",
+  "summary": "Sistema de entregas de materiais de construção, da organização das entregas à comprovação. Em homologação.",
   "problem": "Organizar separação, distribuição, acompanhamento e comprovação de entregas entre os participantes da operação.",
   "role": "Concepção, modelagem, implementação e homologação com fluxos de operação real.",
   "scope": [
@@ -51,12 +56,12 @@ export const projects: Project[] = [
   ],
   "constraints": [
     "Repositório privado",
-    "Lançamento previsto, sujeito à homologação"
+    "Em homologação, sem lançamento público confirmado"
   ],
   "architecture": "Next.js, NestJS, TypeScript, PostgreSQL, Prisma e Docker.",
   "decisions": "Modelar permissões e responsabilidades no servidor; validar o fluxo com dados fictícios antes de produção.",
   "validation": "Testes automatizados e homologação em andamento; feedback operacional orienta os ajustes.",
-  "currentState": "Em homologação e desenvolvimento; previsão de lançamento em janeiro de 2027.",
+  "currentState": "Em homologação e desenvolvimento.",
   "limitations": [
     "Aceite operacional e uso em produção ainda não confirmados."
   ],
@@ -68,7 +73,12 @@ export const projects: Project[] = [
     "Prisma",
     "Docker"
   ],
-  "featured": true
+  "featured": true,
+  "proof": [
+    "Separação, distribuição e comprovação no mesmo sistema",
+    "Permissões e responsabilidades modeladas no servidor",
+    "Testes automatizados e homologação com feedback operacional"
+  ]
 },
 {
   "slug": "itera",
@@ -199,6 +209,16 @@ export const projects: Project[] = [
       'Supabase/PostgreSQL com RLS',
       'Vercel',
     ],
+    cover: {
+      src: '/images/projects/mambucaba-live.jpg',
+      alt: 'Página inicial publicada do Caminhos de Mambucaba, plataforma territorial com mapa e experiências',
+      caption: 'Interface do produto publicado em caminhosdemambucaba.live.',
+    },
+    proof: [
+      'Publicado em caminhosdemambucaba.live',
+      'Demandas com protocolo e exportação em texto, JSON e PDF',
+      'Next.js 16, React 19 e Supabase/PostgreSQL com RLS',
+    ],
     repository: 'https://github.com/luis-botelho/instituto-platform',
     demo: 'https://caminhosdemambucaba.live',
     readme: {
@@ -257,6 +277,11 @@ export const projects: Project[] = [
       'Vitest',
       'Docker Compose',
     ],
+    proof: [
+      'Produtos e promoções por horário em API REST',
+      'SQL puro, transações manuais e arquitetura em camadas',
+      'Testes unitários com Vitest e Docker Compose',
+    ],
     repository: 'https://github.com/luis-botelho/goomer-backend',
     readme: {
       repository: 'luis-botelho/goomer-backend',
@@ -295,6 +320,11 @@ export const projects: Project[] = [
     currentState: 'MVP concluído.',
     limitations: [],
     stack: ['Go', 'Chi', 'React', 'TypeScript', 'Docker'],
+    proof: [
+      'API em Go com Chi e interface React/TypeScript',
+      'Testes de backend e execução com Docker',
+      'Alternativa de teclado ao drag-and-drop',
+    ],
     repository: 'https://github.com/luis-botelho/desafio-fullstack-veritas',
     readme: {
       repository: 'luis-botelho/desafio-fullstack-veritas',
@@ -329,6 +359,11 @@ export const projects: Project[] = [
     currentState: 'MVP concluído, com demo web publicada.',
     limitations: [],
     stack: ['React 19', 'Vite', 'Node.js', 'Express 5', 'LangGraph', 'Ollama', 'Supabase'],
+    proof: [
+      'Demo web publicada',
+      'Embarcações, manutenções e inspeções modeladas no domínio',
+      'React 19/Vite na interface e Node.js/Express 5 na API',
+    ],
     repository: 'https://github.com/luis-botelho/safeanchor-monorepo',
     readme: {
       repository: 'luis-botelho/safeanchor-monorepo',
@@ -375,6 +410,11 @@ export const projects: Project[] = [
       'Projeto ativo, com perfis e instalador seguro disponíveis. A evolução para uma central multiagente está em desenvolvimento, sem orquestração completa validada.',
     limitations: ['O merge automático completo está planejado, não implementado.'],
     stack: ['Shell', 'JSON', 'GitHub Actions', 'OpenCode'],
+    proof: [
+      'Manifests JSON como fonte de verdade',
+      'Instalador com dry-run e modo seguro',
+      'Regras explícitas de compatibilidade entre perfis',
+    ],
     repository: 'https://github.com/luis-botelho/open-megazord',
     readme: {
       repository: 'luis-botelho/open-megazord',
@@ -459,18 +499,23 @@ export const projects: Project[] = [
       'Exportação local; o PDF selecionado não é enviado ao servidor',
     ],
     architecture:
-      'Next.js App Router, TypeScript, SCSS Modules, Zod e componentes de estado; parsing e exportação executados no navegador.',
+      'Next.js 15, React 19, TypeScript, SCSS Modules e Zod; parsing e exportação executados no navegador.',
     decisions:
       'Separar recursos já demonstráveis do roadmap e processar documentos localmente, sem transferir o edital para um servidor.',
     validation:
-      'O repositório inclui checagem de tipos e testes Vitest para o MVP.',
+      'Cerca de 6.500 linhas de TS/TSX e 17 arquivos de teste Vitest, além da checagem de tipos.',
     currentState:
       'MVP em fase demonstrável; integração com fontes públicas e backend real permanecem como próximos passos.',
     limitations: [
       'O produto não substitui assessoria jurídica ou financeira.',
       'As oportunidades não são consultadas em uma fonte de dados ativa nesta versão.',
     ],
-    stack: ['Next.js', 'TypeScript', 'Zod', 'Vitest', 'PDF.js', 'ExcelJS'],
+    stack: ['Next.js 15', 'React 19', 'TypeScript', 'Zod', 'Vitest', 'PDF.js', 'ExcelJS'],
+    proof: [
+      'Cerca de 6.500 linhas de TS/TSX',
+      '17 arquivos de teste Vitest',
+      'Next.js 15 e React 19, com processamento local de PDFs',
+    ],
     repository: 'https://github.com/luis-botelho/new-horizon',
     readme: {
       repository: 'luis-botelho/new-horizon',
@@ -609,7 +654,7 @@ export const projects: Project[] = [
     name: 'SecureAuth Web3',
     status: 'Laboratório',
     eyebrow: 'Laboratório',
-    summary: 'Projeto de laboratório mantido entre os estudos.',
+    summary: 'Estudo antigo de autenticação Web3, sem escopo de produto documentado.',
     problem: '',
     role: '',
     scope: [],
@@ -625,8 +670,8 @@ export const projects: Project[] = [
     slug: 'frostycamp-home',
     name: 'FrostyCamp Home',
     status: 'Legado',
-    eyebrow: 'Legado',
-    summary: 'Projeto legado.',
+    eyebrow: 'Arquivo · landing page',
+    summary: 'Landing page antiga em React, mantida como registro da formação inicial.',
     problem: '',
     role: '',
     scope: [],
@@ -634,7 +679,7 @@ export const projects: Project[] = [
     architecture: '',
     decisions: '',
     validation: '',
-    currentState: 'Projeto legado.',
+    currentState: 'Mantido apenas no arquivo de projetos.',
     limitations: [],
     stack: [],
   },
@@ -642,8 +687,8 @@ export const projects: Project[] = [
     slug: 'bluesoul',
     name: 'BlueSoul',
     status: 'Legado',
-    eyebrow: 'Legado',
-    summary: 'Projeto legado.',
+    eyebrow: 'Arquivo · estudo narrativo',
+    summary: 'Estudo narrativo antigo, mantido no arquivo sem escopo de produto atual.',
     problem: '',
     role: '',
     scope: [],
@@ -651,7 +696,7 @@ export const projects: Project[] = [
     architecture: '',
     decisions: '',
     validation: '',
-    currentState: 'Projeto legado.',
+    currentState: 'Mantido apenas no arquivo de projetos.',
     limitations: [],
     stack: [],
   },
@@ -659,8 +704,8 @@ export const projects: Project[] = [
     slug: 'jogo-do-humor',
     name: 'Jogo do Humor',
     status: 'Legado',
-    eyebrow: 'Legado',
-    summary: 'Projeto legado.',
+    eyebrow: 'Arquivo · HTML, CSS e JavaScript',
+    summary: 'Exercício antigo de troca de humor com HTML, CSS e JavaScript.',
     problem: '',
     role: '',
     scope: [],
@@ -668,15 +713,15 @@ export const projects: Project[] = [
     architecture: '',
     decisions: '',
     validation: '',
-    currentState: 'Projeto legado.',
+    currentState: 'Mantido apenas no arquivo de projetos.',
     limitations: [],
     stack: [],
   },
 ]
 
 const solidSlugs = [
-  'caminhos-de-mambucaba', 'mv-pisos', 'na-rota', 'open-megazord',
-  'goomer-menu-api', 'mini-kanban-veritas', 'safeanchor', 'new-horizon',
+  'caminhos-de-mambucaba', 'mv-pisos', 'na-rota', 'new-horizon',
+  'open-megazord', 'mini-kanban-veritas', 'goomer-menu-api', 'safeanchor',
 ]
 const studySlugs = [
   'itera', 'ragnarock', 'web3-shield', 'guaiamu-travel-platform', 'vending-machine',

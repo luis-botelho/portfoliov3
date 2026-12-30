@@ -14,7 +14,7 @@ export const certificateRelations: CertificateRelation[] = [
     certificateId: 'dio-TOA8DRBH',
     projectSlug: 'goomer-menu-api',
     reason:
-      'Documentar arquitetura (user-flow, data-flow, ERD) antes de escrever código é a prática oposta ao vibe coding sem controle — disciplina que este certificado reforça.',
+      'Documentar arquitetura (user-flow, data-flow, ERD) antes de escrever código é engenharia assistida por IA com revisão, testes e decisões documentadas.',
   },
   {
     certificateId: 'blue-2021-frontend-tasks',

@@ -33,13 +33,19 @@ export default function ProjectsPage() {
         </div>
       </section>
       <section className={styles.group} aria-labelledby="estudos-legado">
-        <h2 id="estudos-legado">More projects and experiments</h2>
-        <p>Technical MVPs, studies and earlier projects, presented with their actual scope.</p>
-        <div className={styles.grid}>
-          {englishStudyProjects.map((project) => (
-            <ProjectCard locale="en" key={project.slug} project={project} />
-          ))}
-        </div>
+        <h2 id="estudos-legado">Archive and experiments</h2>
+        <p>
+          Studies, technical MVPs and earlier projects stay collapsed so they do
+          not dilute the main cases. Each one keeps its real status.
+        </p>
+        <details className={styles.archive}>
+          <summary>Open archive ({englishStudyProjects.length} projects)</summary>
+          <div className={styles.grid}>
+            {englishStudyProjects.map((project) => (
+              <ProjectCard locale="en" key={project.slug} project={project} compact />
+            ))}
+          </div>
+        </details>
       </section>
     </main>
   )

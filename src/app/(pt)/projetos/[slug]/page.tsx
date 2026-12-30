@@ -70,6 +70,11 @@ export default async function CaseStudy({
         </figure>
       )}
       <div className={styles.content}>
+        {project.proof && project.proof.length > 0 && (
+          <CaseSection title="Prova concreta">
+            <List items={project.proof} />
+          </CaseSection>
+        )}
         {project.problem && (
           <CaseSection title="Problema">
             <p>{project.problem}</p>

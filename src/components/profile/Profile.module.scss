@@ -68,3 +68,40 @@
   max-width: 600px;
   font-size: 0.9rem;
 }
+
+.trajectory {
+  display: grid;
+  gap: 0;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.trajectory li {
+  padding: 1.15rem 0 1.15rem 1.5rem;
+  border-left: 1px solid $line;
+}
+
+.trajectory li + li {
+  border-top: 1px solid $line;
+}
+
+.trajectory h3 {
+  margin: 0.35rem 0;
+  font-size: 1.08rem;
+  line-height: 1.35;
+}
+
+.trajectory p {
+  margin: 0;
+  color: $muted;
+}
+
+.trajectory .period {
+  color: $green;
+  font:
+    0.76rem var(--font-jetbrains-mono),
+    monospace;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}

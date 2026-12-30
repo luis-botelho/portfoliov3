@@ -141,3 +141,25 @@
 .knowledge a {
   color: #d8774d;
 }
+
+.pageSection {
+  padding-top: 1rem;
+}
+
+.externalTitle {
+  margin-top: 3rem;
+  font-size: clamp(1.5rem, 3vw, 2.2rem) !important;
+}
+
+.badge {
+  color: #f0a37f;
+}
+
+.tags {
+  color: #a8c29c;
+}
+
+.card h3 a:hover,
+.profiles {
+  color: #f0a37f;
+}

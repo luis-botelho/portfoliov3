@@ -96,8 +96,8 @@
     {
       "name": "M&V Pisos",
       "status": {
-        "pt": "Em homologação · previsão jan/2027",
-        "en": "Acceptance testing · target Jan 2027"
+        "pt": "Em homologação",
+        "en": "Acceptance testing"
       },
       "bullets": {
         "pt": [
@@ -113,8 +113,8 @@
     {
       "name": "na-rota",
       "status": {
-        "pt": "Em homologação · previsão jan/2027",
-        "en": "Acceptance testing · target Jan 2027"
+        "pt": "Em homologação",
+        "en": "Acceptance testing"
       },
       "bullets": {
         "pt": [

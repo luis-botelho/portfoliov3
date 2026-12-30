@@ -17,7 +17,7 @@ test('artigo técnico é descoberto na home e possui alternates canônicos', asy
   expect(article.author['@id']).toBe(base + '/#person')
   expect(article.inLanguage).toBe('pt-BR')
   await page.getByRole('link', { name: 'English', exact: true }).click()
-  await expect(page.getByRole('heading', { level: 1 })).toHaveText(/recover a vibe-coded TypeScript project/)
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText(/recover an AI-assisted TypeScript project/)
   await expect(page.locator('link[rel="canonical"]')).toHaveAttribute('href', base + '/en/artigos/' + slug)
   await expect(page.locator('link[hreflang="pt-BR"]')).toHaveAttribute('href', base + '/artigos/' + slug)
   const sitemap = await (await request.get('/sitemap.xml')).text()

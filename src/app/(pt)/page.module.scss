@@ -388,3 +388,65 @@
     flex-direction: column;
   }
 }
+
+.socialActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 1.25rem;
+}
+
+.socialActions a {
+  padding: 0.65rem 0.9rem;
+  border: 1px solid $green;
+  color: $paper;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.socialActions a:hover {
+  border-color: $terracotta;
+  color: $terracotta;
+}
+
+.skillGroups {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.skillGroups h3 {
+  margin: 0 0 1rem;
+  color: $paper;
+  font-size: 1rem;
+}
+
+.skillGroups .tags {
+  margin: 0;
+}
+
+.skillGroups .tags li {
+  color: $paper;
+  font-size: 0.85rem;
+}
+
+.skillGroups .secondaryTags li {
+  color: $muted;
+}
+
+.contactLinks a {
+  font-size: 1.02rem;
+  font-weight: 700;
+}
+
+.contactLinks .email {
+  font-size: clamp(1.05rem, 2.4vw, 1.35rem);
+}
+
+@media (width <= 700px) {
+  .skillGroups {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+}

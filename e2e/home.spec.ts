@@ -48,7 +48,8 @@ test('cases empresariais são bilíngues e não publicam repositório privado', 
       await page.goto(prefix + '/projetos/' + slug)
       await expect(page.locator('h1')).toBeVisible()
       await expect(page.getByRole('link', { name: /^(Repositório|Repository)/ })).toHaveCount(0)
-      await expect(page.locator('main')).toContainText(/(janeiro|January)( de)? 2027/)
+      await expect(page.locator('main')).toContainText(/(homologação|acceptance testing)/i)
+      await expect(page.locator('main')).not.toContainText(/(janeiro|January)( de)? 2027/)
     }
   }
 })

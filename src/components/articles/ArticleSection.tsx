@@ -5,8 +5,15 @@ import { localizedPath } from '@/lib/i18n'
 import type { Locale } from '@/lib/i18n'
 import styles from './Articles.module.scss'
 
-export async function ArticleSection({ locale = 'pt' }: { locale?: Locale }) {
-  const articles = await getArticles()
+export async function ArticleSection({
+  locale = 'pt',
+  variant = 'home',
+}: {
+  locale?: Locale
+  variant?: 'home' | 'page'
+}) {
+  const allArticles = await getArticles()
+  const articles = variant === 'home' ? allArticles.slice(0, 3) : allArticles
   const english = locale === 'en'
   const dateFormat = new Intl.DateTimeFormat(english ? 'en-US' : 'pt-BR', {
     day: 'numeric',
@@ -17,29 +24,54 @@ export async function ArticleSection({ locale = 'pt' }: { locale?: Locale }) {
   return (
     <section
       id="artigos"
-      className={styles.section}
-      aria-labelledby="artigos-titulo"
+      className={`${styles.section} ${variant === 'page' ? styles.pageSection : ''}`}
+      aria-labelledby={variant === 'home' ? 'artigos-titulo' : undefined}
+      aria-label={variant === 'page' ? (english ? 'Articles' : 'Artigos') : undefined}
     >
-      <p className="eyebrow">
-        05 / {english ? 'Writing & learning' : 'Escrita e aprendizado'}
-      </p>
-      <h2 id="artigos-titulo">{english ? 'Articles' : 'Artigos'}</h2>
-      <p className={styles.intro}>
-        {english
-          ? 'Practical guides on debugging, software engineering and TypeScript, plus my writing on Dev.to and Medium.'
-          : 'Guias práticos de depuração, engenharia de software e TypeScript, além das minhas publicações no Dev.to e Medium.'}
-      </p>
+      {variant === 'home' && (
+        <>
+          <p className="eyebrow">
+            05 / {english ? 'Writing & learning' : 'Escrita e aprendizado'}
+          </p>
+          <h2 id="artigos-titulo">
+            {english
+              ? 'AI-assisted engineering, with review and tests.'
+              : 'Engenharia assistida por IA, com revisão e testes.'}
+          </h2>
+          <p className={styles.intro}>
+            {english
+              ? 'How I specify, review and validate AI-assisted work — plus selected writing on TypeScript, Go and software engineering.'
+              : 'Como especifico, reviso e valido trabalho assistido por IA — e uma seleção de textos sobre TypeScript, Go e engenharia de software.'}
+          </p>
+        </>
+      )}
       <div className={styles.grid}>
-        {knowledgeArticles.map(article => (
+        {knowledgeArticles.map((article) => (
           <article key={article.slug} className={styles.card}>
-            <div className={styles.meta}><span className={styles.badge}>{english ? 'Original guide' : 'Guia original'}</span></div>
-            <h3><Link href={localizedPath(locale, '/artigos/' + article.slug)}>{article[locale].title} ↗</Link></h3>
+            <div className={styles.meta}>
+              <span className={styles.badge}>
+                {english ? 'Original guide' : 'Guia original'}
+              </span>
+            </div>
+            <h3>
+              <Link href={localizedPath(locale, '/artigos/' + article.slug)}>
+                {article[locale].title} ↗
+              </Link>
+            </h3>
             <p>{article[locale].description}</p>
           </article>
         ))}
       </div>
-      <div className={styles.profiles}><Link href={localizedPath(locale, '/artigos')}>{english ? 'Browse technical articles' : 'Ver artigos técnicos'} ↗</Link></div>
-      <h2>{english ? 'External publications' : 'Publicações externas'}</h2>
+      {variant === 'home' && (
+        <div className={styles.profiles}>
+          <Link href={localizedPath(locale, '/artigos')}>
+            {english ? 'Browse all articles' : 'Ver todos os artigos'} ↗
+          </Link>
+        </div>
+      )}
+      <h2 className={styles.externalTitle}>
+        {english ? 'Selected external publications' : 'Publicações externas selecionadas'}
+      </h2>
       {articles.length ? (
         <div className={styles.grid}>
           {articles.map((article) => (
@@ -80,11 +112,7 @@ export async function ArticleSection({ locale = 'pt' }: { locale?: Locale }) {
         </p>
       )}
       <div className={styles.profiles}>
-        <a
-          href="https://dev.to/luisbotelho"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
+        <a href="https://dev.to/luisbotelho" target="_blank" rel="noopener noreferrer">
           {english ? 'All on Dev.to' : 'Todos no Dev.to'} ↗
         </a>
         <a

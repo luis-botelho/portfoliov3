@@ -6,8 +6,8 @@ export const knowledgeArticles: KnowledgeArticle[] = [
   {
     "slug": "recuperar-projeto-typescript-vibe-coding",
     "pt": {
-      "title": "Como recuperar um projeto TypeScript feito com vibe coding",
-      "description": "Um método prático para estabilizar software gerado com IA: Git, ambiente reproduzível, baseline, testes de fluxo e checkpoints.",
+      "title": "Como recuperar um projeto TypeScript de engenharia assistida por IA",
+      "description": "Engenharia assistida por IA com revisão, testes e decisões documentadas: Git, ambiente reproduzível, baseline, testes de fluxo e checkpoints.",
       "intro": "Um projeto que parecia pronto no chat pode falhar fora da máquina original. Antes de reescrever o código, é melhor identificar o que funciona, o que está quebrado e como reproduzir o estado atual. Este guia descreve uma sequência de diagnóstico com exemplos fictícios, válida para um projeto TypeScript com npm e Git.",
       "sections": [
         {
@@ -68,8 +68,8 @@ export const knowledgeArticles: KnowledgeArticle[] = [
       ]
     },
     "en": {
-      "title": "How to recover a vibe-coded TypeScript project",
-      "description": "A practical recovery workflow for AI-assisted software: Git, reproducible setup, baseline checks, workflow tests and checkpoints.",
+      "title": "How to recover an AI-assisted TypeScript project",
+      "description": "AI-assisted engineering with review, tests and documented decisions: Git, reproducible setup, baseline checks, workflow tests and checkpoints.",
       "intro": "A project that looked ready in chat can fail outside its original machine. Before rewriting the code, identify what works, what is broken and how to reproduce the current state. This guide uses fictitious examples for a TypeScript project with npm and Git.",
       "sections": [
         {

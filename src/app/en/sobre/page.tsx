@@ -2,6 +2,7 @@ import { pageMetadata } from '@/lib/i18n'
 import Link from 'next/link'
 import { englishProfile as profile } from '@/data/profile.en'
 import { curriculo } from '@/content/curriculo'
+import { Trajectory } from '@/components/profile/Trajectory'
 import styles from '@/app/(pt)/sobre/page.module.scss'
 
 export const metadata = pageMetadata(
@@ -43,13 +44,13 @@ export default function AboutPage() {
           <article className={styles.entry}>
             <p className={styles.meta}>Business project · In development</p>
             <h3>M&amp;V Pisos</h3>
-            <p>I took over the evolution of a store prototype into an e-commerce product; target launch January 2027, subject to acceptance.</p>
+            <p>I took over the evolution of a store prototype into an e-commerce product; now in acceptance testing, with no confirmed public launch.</p>
             <Link href="/en/projetos/mv-pisos">Read the case ↗</Link>
           </article>
           <article className={styles.entry}>
             <p className={styles.meta}>Business project · Acceptance testing</p>
             <h3>na-rota</h3>
-            <p>Delivery system for the company’s operations; target launch January 2027, subject to acceptance.</p>
+            <p>Delivery system for the company’s operations; now in acceptance testing, with no confirmed production use.</p>
             <Link href="/en/projetos/na-rota">Read the case ↗</Link>
           </article>
         </div>
@@ -69,20 +70,16 @@ export default function AboutPage() {
       </section>
       <section className={styles.story} aria-labelledby="experiencia-titulo">
         <div>
-          <p className="eyebrow">Additional experience</p>
-          <h2 id="experiencia-titulo">User, operations and business context.</h2>
+          <p className="eyebrow">Background</p>
+          <h2 id="experiencia-titulo">Milestones without opening the resume.</h2>
           <p>
-            This page prioritizes software products, education and published
-            projects; complete dates and roles are in the resume.
-          </p>
-        </div>
-        <div className={styles.entries}>
-          <p>
-            Earlier experience includes front-end development at OSF Digital, IT
-            support, customer service and operations. Dates, roles and details
-            are in the full resume.
+            Operations, volunteering, education and my first formal technology
+            role — the rest of the timeline is in the resume.
           </p>
           <Link href="/en/curriculo">View full resume ↗</Link>
+        </div>
+        <div className={styles.entries}>
+          <Trajectory locale="en" />
         </div>
       </section>
       <section className={styles.story} aria-labelledby="formacao-titulo">
@@ -103,8 +100,13 @@ export default function AboutPage() {
       <section className={styles.contact}>
         <p className="eyebrow">Contact</p>
         <h2>Professional contact.</h2>
-        <p>Resume, projects and background are available on this site.</p>
-        <a href={`mailto:${profile.email}`}>{profile.email}</a>
+        <p>Direct email, code on GitHub and background on LinkedIn.</p>
+        <div className={styles.actions}>
+          <a className={styles.primary} href={`mailto:${profile.email}`}>{profile.email}</a>
+          <a href="https://github.com/luis-botelho" target="_blank" rel="noreferrer">GitHub ↗</a>
+          <a href="https://linkedin.com/in/luis-botelho" target="_blank" rel="noreferrer">LinkedIn ↗</a>
+          <a href={profile.resume} download>Resume PDF ↓</a>
+        </div>
       </section>
     </main>
   )

@@ -30,16 +30,21 @@ export default function ProjectsPage() {
         </div>
       </section>
       <section className={styles.group} aria-labelledby="estudos-legado">
-        <h2 id="estudos-legado">Mais projetos e experimentos</h2>
+        <h2 id="estudos-legado">Arquivo e experimentos</h2>
         <p>
-          MVPs técnicos, estudos e projetos anteriores, organizados pelo escopo
-          que realmente têm.
+          Estudos, MVPs técnicos e projetos anteriores ficam recolhidos para
+          não diluir os cases principais. Cada um mantém o status real.
         </p>
-        <div className={styles.grid}>
-          {studyProjects.map((project) => (
-            <ProjectCard key={project.slug} project={project} />
-          ))}
-        </div>
+        <details className={styles.archive}>
+          <summary>
+            Abrir arquivo ({studyProjects.length} projetos)
+          </summary>
+          <div className={styles.grid}>
+            {studyProjects.map((project) => (
+              <ProjectCard key={project.slug} project={project} compact />
+            ))}
+          </div>
+        </details>
       </section>
     </main>
   )

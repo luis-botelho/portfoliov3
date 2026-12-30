@@ -3,7 +3,7 @@ import Link from 'next/link'
 import Image from 'next/image'
 import { ProjectCard } from '@/components/projects/ProjectCard'
 import { featuredProjects } from '@/data/projects'
-import { CertificateSection } from '@/components/certificates/CertificateSection'
+import { Trajectory } from '@/components/profile/Trajectory'
 import { profile } from '@/data/profile'
 import styles from './page.module.scss'
 
@@ -26,7 +26,7 @@ export default function HomePage() {
               Estudante de Engenharia de Software na Estácio. Uno experiência em operações e compras à construção de software, da modelagem à entrega, com revisão, testes e decisões documentadas.
             </p>
             <p className={styles.note}>
-              TypeScript · Node.js · NestJS · Python · Go · PostgreSQL
+              TypeScript · Node.js · NestJS · PostgreSQL · React/Next.js
             </p>
             <div className={styles.actions}>
               <a className={styles.primary} href="#projetos">
@@ -36,6 +36,14 @@ export default function HomePage() {
                 Baixar currículo PDF ↓
               </a>
               <a href={`mailto:${profile.email}`}>Entrar em contato ↗</a>
+            </div>
+            <div className={styles.socialActions} aria-label="Perfis profissionais">
+              <a href="https://github.com/luis-botelho" target="_blank" rel="noreferrer">
+                GitHub ↗
+              </a>
+              <a href="https://linkedin.com/in/luis-botelho" target="_blank" rel="noreferrer">
+                LinkedIn ↗
+              </a>
             </div>
           </div>
           <aside
@@ -134,7 +142,7 @@ export default function HomePage() {
             <Link href="/projetos">Ver todos os cases ↗</Link>
           </div>
           <p className={styles.intro}>
-            Ao lado de Caminhos de Mambucaba, M&amp;V Pisos e na-rota representam minha atuação em projetos empresariais reais. Ambos têm lançamento previsto para janeiro de 2027, sujeito à homologação. Cada case distingue entrega, validação e roadmap.
+            Ao lado de Caminhos de Mambucaba, M&amp;V Pisos e na-rota representam minha atuação em projetos empresariais reais. Ambos estão em homologação, sem lançamento público confirmado. Cada case distingue entrega, validação e roadmap.
           </p>
           <div className={styles.projectGrid}>
             {featuredProjects
@@ -146,66 +154,68 @@ export default function HomePage() {
         </section>
         <section className={styles.journey} aria-labelledby="jornada">
           <div>
-            <p className="eyebrow">03 / Formação e prática</p>
-            <h2 id="jornada">Estudante de Engenharia de Software. Desenvolvedor na prática.</h2>
+            <p className="eyebrow">03 / Trajetória</p>
+            <h2 id="jornada">Operação real, software e formação em andamento.</h2>
             <p>
-              Curso Engenharia de Software na Estácio e aplico a formação em
-              produtos web, APIs e plataformas com escopo e decisões documentados.
+              A trajetória completa está no currículo; aqui ficam os marcos que
+              explicam o trabalho atual, sem precisar abrir o PDF.
             </p>
             <Link href="/sobre">Conheça minha formação e trajetória ↗</Link>
           </div>
-          <ol>
-            <li>
-              <span>Formação em andamento</span>
-              <h3>Engenharia de Software</h3>
-              <p>Universidade Estácio de Sá.</p>
-            </li>
-            <li>
-              <span>Atuação</span>
-              <h3>Desenvolvimento full-stack</h3>
-              <p>Aplicações web, APIs e produtos digitais.</p>
-            </li>
-            <li>
-              <span>Transparência técnica</span>
-              <h3>Cases com estado real e limitações claras</h3>
-              <p>Repositórios e escopo de cada projeto disponíveis para avaliação.</p>
-            </li>
-          </ol>
+          <Trajectory />
         </section>
         <section className={styles.stack} aria-labelledby="stack">
           <p className="eyebrow">04 / Competências</p>
           <h2 id="stack">Tecnologias que aplico nos projetos.</h2>
-          <ul className={styles.tags}>
-            {profile.skills.map((item) => (
-              <li key={item}>{item}</li>
-            ))}
-          </ul>
+          <div className={styles.skillGroups}>
+            <div>
+              <h3>Núcleo</h3>
+              <ul className={styles.tags}>
+                {profile.coreSkills.map((item) => (
+                  <li key={item}>{item}</li>
+                ))}
+              </ul>
+            </div>
+            <div>
+              <h3>Também aplico</h3>
+              <ul className={`${styles.tags} ${styles.secondaryTags}`}>
+                {profile.secondarySkills.map((item) => (
+                  <li key={item}>{item}</li>
+                ))}
+              </ul>
+            </div>
+          </div>
         </section>
         <ArticleSection />
-        <CertificateSection />
         <section
           className={styles.contact}
           id="contato"
           aria-labelledby="contato-titulo"
         >
           <div>
-            <p className="eyebrow">07 / Contato</p>
+            <p className="eyebrow">06 / Contato</p>
             <h2 id="contato-titulo">Contato profissional.</h2>
             <p>
-              Currículo, projetos, certificados e trajetória disponíveis neste
-              site.
+              Para vaga, projeto ou conversa técnica: e-mail é o caminho mais
+              direto. Código e trajetória estão nos perfis abaixo.
             </p>
           </div>
           <div className={styles.contactLinks}>
             <a className={styles.email} href={`mailto:${profile.email}`}>
-              Conversar por e-mail ↗
+              {profile.email} ↗
+            </a>
+            <a href="https://github.com/luis-botelho" target="_blank" rel="noreferrer">
+              GitHub — código e projetos ↗
             </a>
             <a
               href="https://linkedin.com/in/luis-botelho"
               target="_blank"
               rel="noreferrer"
             >
-              LinkedIn ↗
+              LinkedIn — trajetória profissional ↗
+            </a>
+            <a href={profile.resume} download>
+              Baixar currículo PDF ↓
             </a>
             <a
               href="https://wa.me/5524992772357"

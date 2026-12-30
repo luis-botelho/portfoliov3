@@ -6,9 +6,9 @@
   padding: 2rem;
   display: flex;
   justify-content: space-between;
-  color: $muted;
+  color: $paper;
   font:
-    0.7rem var(--font-jetbrains-mono),
+    0.8rem var(--font-jetbrains-mono),
     monospace;
   border-top: 1px solid $line;
 }
@@ -23,4 +23,10 @@
 .footer {
   flex-wrap: wrap;
   gap: 1rem;
+}
+
+.footer a {
+  color: $terracotta;
+  font-weight: 700;
+  text-underline-offset: 4px;
 }

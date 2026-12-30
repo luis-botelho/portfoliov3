@@ -2,6 +2,7 @@ import { pageMetadata } from '@/lib/i18n'
 import Link from 'next/link'
 import { profile } from '@/data/profile'
 import { curriculo } from '@/content/curriculo'
+import { Trajectory } from '@/components/profile/Trajectory'
 import styles from './page.module.scss'
 
 export const metadata = pageMetadata(
@@ -43,13 +44,13 @@ export default function AboutPage() {
           <article className={styles.entry}>
             <p className={styles.meta}>Projeto empresarial · Em desenvolvimento</p>
             <h3>M&amp;V Pisos</h3>
-            <p>Assumi a evolução de um protótipo da loja para um e-commerce; lançamento previsto para janeiro de 2027, sujeito à homologação.</p>
+            <p>Assumi a evolução de um protótipo da loja para um e-commerce; hoje em homologação, sem lançamento público confirmado.</p>
             <Link href="/projetos/mv-pisos">Ler o case ↗</Link>
           </article>
           <article className={styles.entry}>
             <p className={styles.meta}>Projeto empresarial · Em homologação</p>
             <h3>na-rota</h3>
-            <p>Sistema de entregas para a operação da empresa; lançamento previsto para janeiro de 2027, sujeito à homologação.</p>
+            <p>Sistema de entregas para a operação da empresa; hoje em homologação, sem uso em produção confirmado.</p>
             <Link href="/projetos/na-rota">Ler o case ↗</Link>
           </article>
         </div>
@@ -69,20 +70,16 @@ export default function AboutPage() {
       </section>
       <section className={styles.story} aria-labelledby="experiencia-titulo">
         <div>
-          <p className="eyebrow">Experiência complementar</p>
-          <h2 id="experiencia-titulo">Contexto de usuário, operação e negócio.</h2>
+          <p className="eyebrow">Trajetória</p>
+          <h2 id="experiencia-titulo">Marcos sem abrir o currículo.</h2>
           <p>
-            Esta página prioriza produtos de software, formação e projetos
-            publicados; datas e funções completas estão no currículo.
-          </p>
-        </div>
-        <div className={styles.entries}>
-          <p>
-            A experiência anterior inclui desenvolvimento front-end na OSF
-            Digital, suporte técnico, atendimento e operações. Datas, funções e
-            detalhes ficam no currículo completo.
+            Operação, voluntariado, formação e primeira experiência formal em
+            tecnologia — o restante da linha do tempo está no currículo.
           </p>
           <Link href="/curriculo">Consultar currículo completo ↗</Link>
+        </div>
+        <div className={styles.entries}>
+          <Trajectory />
         </div>
       </section>
       <section className={styles.story} aria-labelledby="formacao-titulo">
@@ -103,8 +100,13 @@ export default function AboutPage() {
       <section className={styles.contact}>
         <p className="eyebrow">Contato</p>
         <h2>Contato profissional.</h2>
-        <p>Currículo, projetos e trajetória disponíveis neste site.</p>
-        <a href={`mailto:${profile.email}`}>{profile.email}</a>
+        <p>E-mail direto, código no GitHub e trajetória no LinkedIn.</p>
+        <div className={styles.actions}>
+          <a className={styles.primary} href={`mailto:${profile.email}`}>{profile.email}</a>
+          <a href="https://github.com/luis-botelho" target="_blank" rel="noreferrer">GitHub ↗</a>
+          <a href="https://linkedin.com/in/luis-botelho" target="_blank" rel="noreferrer">LinkedIn ↗</a>
+          <a href={profile.resume} download>Currículo PDF ↓</a>
+        </div>
       </section>
     </main>
   )

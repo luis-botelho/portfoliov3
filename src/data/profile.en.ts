@@ -7,26 +7,20 @@ export const englishProfile = {
   location: 'Angra dos Reis, RJ, Brazil',
   resume: '/cv/luis-botelho-resume.pdf',
   summary: curriculo.summary.en,
-  skills: [
+  coreSkills: [
     'TypeScript',
-    'JavaScript',
-    'Go',
-    'SQL',
-    'React',
-    'Next.js',
     'Node.js',
     'NestJS',
-    'Python',
-    'Prisma',
-    'Fastify',
-    'Express',
     'PostgreSQL',
-    'Supabase',
+    'React / Next.js',
     'REST APIs',
+  ],
+  secondarySkills: [
+    'Go',
+    'Python',
     'Docker',
-    'Vitest',
+    'Vitest / testing',
     'Git / GitHub',
-    'Vercel',
     'Advanced English',
   ],
 }
@@ -43,7 +37,7 @@ const translations: Record<string, Translation> = {
     role: 'Public tenders',
     period: 'since Oct 2026',
     description:
-      'Full tender cycle: notice analysis, standard file, bidding and delivery follow-up. I also took responsibility for developing M&V Pisos and na-rota, with target launches in January 2027.',
+      'Full tender cycle: notice analysis, standard file, bidding and delivery follow-up. I also took responsibility for developing M&V Pisos and na-rota, now in acceptance testing.',
   },
   'Frade Spot Participações|2026-05-18': {
     role: 'Call Center Agent',

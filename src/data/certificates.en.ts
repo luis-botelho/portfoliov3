@@ -133,7 +133,7 @@ export const englishCertificates: Record<
 
 export const englishRelations: Record<string, string> = {
   'dio-TOA8DRBH:goomer-menu-api':
-    'Documenting architecture (user-flow, data-flow, ERD) before writing code is the opposite of uncontrolled vibe coding — a discipline reinforced by this certificate.',
+    'Documenting architecture (user-flow, data-flow, ERD) before writing code is AI-assisted engineering with review, tests and documented decisions.',
   'blue-2021-frontend-tasks:mini-kanban-veritas':
     'React task interfaces: state, editing and workflow organization.',
   'blue-2021-components-usestate:guaiamu-travel-platform':
