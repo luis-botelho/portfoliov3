@@ -2,7 +2,7 @@ import { siteUrl } from '@/lib/site'
 import { languageAlternates, localizedPath, type Locale } from '@/lib/i18n'
 import type { MetadataRoute } from 'next'
 import { projects } from '@/data/projects'
-import { knowledgeArticles } from '@/data/knowledge'
+import { blogArticles } from '@/data/blog'
 export default function sitemap(): MetadataRoute.Sitemap {
   const paths = [
     '/',
@@ -11,7 +11,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/sobre',
     '/curriculo',
     '/artigos',
-    ...knowledgeArticles.map(({ slug }) => `/artigos/${slug}`),
+    ...blogArticles.map(({ slug }) => `/artigos/${slug}`),
     ...projects.map(({ slug }) => `/projetos/${slug}`),
   ]
   return paths.flatMap((path) =>

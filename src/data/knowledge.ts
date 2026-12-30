@@ -1,10 +1,15 @@
 export type KnowledgeSection = { heading: string; paragraphs: string[]; code?: string }
-export type KnowledgeLocale = { title: string; description: string; intro: string; sections: KnowledgeSection[]; related: { slug: string; label: string }[] }
-export type KnowledgeArticle = { slug: string; pt: KnowledgeLocale; en: KnowledgeLocale }
+export type ArticleSource = { platform: 'Dev.to' | 'Medium'; url: string }
+export type ArticleOrigin = 'original' | 'Dev.to' | 'Medium' | 'Dev.to + Medium'
+export type KnowledgeLocale = { title: string; description: string; intro: string; sections: KnowledgeSection[]; related: { slug: string; label: string }[]; authorNote?: string }
+export type KnowledgeArticle = { slug: string; publishedAt: string; tags: string[]; origin: ArticleOrigin; sources?: ArticleSource[]; pt: KnowledgeLocale; en: KnowledgeLocale }
 
 export const knowledgeArticles: KnowledgeArticle[] = [
   {
     "slug": "recuperar-projeto-typescript-vibe-coding",
+    "publishedAt": "2026-12-01",
+    "tags": ["typescript", "engenharia assistida por IA", "testes", "git"],
+    "origin": "original",
     "pt": {
       "title": "Como recuperar um projeto TypeScript de engenharia assistida por IA",
       "description": "Engenharia assistida por IA com revisão, testes e decisões documentadas: Git, ambiente reproduzível, baseline, testes de fluxo e checkpoints.",

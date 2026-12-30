@@ -2,8 +2,7 @@ import { pageMetadata } from '@/lib/i18n'
 import { ArticleSection } from '@/components/articles/ArticleSection'
 import styles from '@/components/articles/Articles.module.scss'
 
-export const metadata = pageMetadata('en', '/artigos', 'Software engineering, TypeScript and programming articles | Luis Fellype Botelho', 'AI-assisted engineering with review, tests and documented decisions — plus selected writing on TypeScript, Go and architecture.')
-export const revalidate = 21600
+export const metadata = pageMetadata('en', '/artigos', 'Mini blog: trajectory, software engineering and learning | Luis Fellype Botelho', 'Original articles plus Dev.to and Medium publications gathered with original dates: backend, public procurement, college, AI with review and honest status.')
 export default function ArticlesPage() {
-  return <main id="conteudo"><header className={styles.section}><h1>Software engineering, TypeScript and programming articles.</h1><p className={styles.intro}>AI-assisted engineering with review, tests and documented decisions — plus selected writing on TypeScript, Go and architecture.</p></header><ArticleSection locale="en" variant="page" /></main>
+  return <main id="conteudo"><header className={styles.section}><h1>Mini blog: trajectory, engineering and learning in public.</h1><p className={styles.intro}>Original writing plus everything I published on Dev.to and Medium, gathered with original dates and source links — from the first MVVM post in July to the 2027–2028 roadmap.</p></header><ArticleSection locale="en" variant="page" /></main>
 }
